@@ -37,12 +37,13 @@ test("translation collisions cannot produce duplicate visible choices", () => {
   }), null);
 });
 
-test("each reviewed phrase stays a valid answer without its near-equivalents as distractors", () => {
+test("reviewed phrases stay playable and exclude near-equivalents only in the affected languages", () => {
   const pairs = [
     [193, 204], [198, 199], [610, 617], [1241, 1268],
     [3000, 3037], [3000, 3043], [3037, 3043],
+    [799, 815, "ja"], [1199, 1209, "zh"],
   ];
-  for (const [a, b] of pairs) {
+  for (const [a, b, distinctLang] of pairs) {
     const entries = [a, b, 1, 2, 3].map((id, index) => ({ ...pool[index], id }));
     for (const correct of entries.slice(0, 2)) {
       for (const targetLang of ["ja", "zh", "ko"]) {
@@ -53,7 +54,8 @@ test("each reviewed phrase stays a valid answer without its near-equivalents as 
           });
           assert.equal(question.options[question.answerIndex].id, correct.id);
           const ids = question.options.map((entry) => entry.id);
-          assert.deepEqual(ids.sort((x, y) => x - y), [1, 2, 3, correct.id]);
+          const expected = targetLang === distinctLang ? [1, 2, a, b] : [1, 2, 3, correct.id];
+          assert.deepEqual(ids.sort((x, y) => x - y), expected, `${correct.id} ${targetLang} ${direction}`);
         }
       }
     }

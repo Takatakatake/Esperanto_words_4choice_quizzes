@@ -534,8 +534,8 @@
 688,8,Advanced 3,General Conversation,Opinions,"Mi pensis, ke li diris ion alian",I thought he said something else.,彼が別のことを言ったと思いました。,我以为他说的是别的。,저는 그가 다른 말을 한 줄 알았어요.,"Я думала, он сказал что-то ещё."
 689,9,Expert 1,General Conversation,Opinions,"Laŭ mi, vi estas la plej bona","In my view, you are the best.",私の考えでは、あなたが一番です。,在我看来，你是最棒的。,제 생각에는 당신이 최고예요.,"По-моему, ты лучший."
 690,8,Advanced 3,General Conversation,Opinions,"Laŭ mi, butikumado estas amuza","In my opinion, shopping is fun.",私の考えでは、買い物は楽しいです。,我认为购物很有趣。,제 생각에는 쇼핑이 재미있어요.,"На мой взгляд, ходить по магазинам это здорово."
-691,10,Expert 2,General Conversation,Opinions,"Sincere dirante, li ne plaĉas al mi","To be frank, I don't like him.",正直に言うと、彼のことは好きではありません。,坦白说，我不喜欢他。,"솔직히 말해서, 저는 그를 좋아하지 않아요.","Откровенно говоря, он мне не нравится."
-692,9,Expert 1,General Conversation,Opinions,"Sincere dirante, estas malfacile kredi tion","To be honest, it's hard to believe this.",正直なところ、これは信じがたいです。,说实话，这很难让人相信。,"솔직히 말해서, 이걸 믿기 어렵네요.","Если честно, в это сложно поверить."
+691,10,Expert 2,General Conversation,Opinions,"Verdire, li ne plaĉas al mi","To be frank, I don't like him.",正直に言うと、彼のことは好きではありません。,坦白说，我不喜欢他。,"솔직히 말해서, 저는 그를 좋아하지 않아요.","Откровенно говоря, он мне не нравится."
+692,9,Expert 1,General Conversation,Opinions,"Sincere dirite, estas malfacile kredi tion","To be honest, it's hard to believe this.",正直なところ、これは信じがたいです。,说实话，这很难让人相信。,"솔직히 말해서, 이걸 믿기 어렵네요.","Если честно, в это сложно поверить."
 693,10,Expert 2,General Conversation,Opinions,"Persone, mi konsideras ĉi tiun filmon la plej bona","Personally, I consider this film the best.",個人的には、この映画が一番だと思います。,就我个人而言，我认为这部电影是最好的。,개인적으로 저는 이 영화를 최고라고 생각해요.,Лично я считаю этот фильм лучшим.
 694,9,Expert 1,General Conversation,Opinions,"Nu, mi devas diri, ke mi esperas la plej bonan","Well, I must say I hope for the best.",そうですね、うまくいくことを願っています。,我只能说，希望一切顺利。,"글쎄요, 저는 좋은 결과가 있기를 바랍니다.","Ну, должна сказать, что я надеюсь на лучшее."
 695,10,Expert 2,General Conversation,Opinions,"Nu, mia propra opinio estas, ke li amas vin","Well, my own opinion is that he loves you.",私の考えでは、彼はあなたのことを愛していると思います。,我个人认为，他是爱你的。,제 생각에는 그가 당신을 사랑하는 것 같아요.,"Ну, по моему мнению, он тебя любит."
@@ -658,7 +658,7 @@
 812,6,Advanced 1,Emergencies,At the Police Station,Kion oni ŝtelis de vi?,What was taken from you?,何を盗まれたのですか？,你有什么东西被偷了？,무엇을 도난당하셨나요?,Что у вас украли?
 813,6,Advanced 1,Emergencies,At the Police Station,Oni ŝtelis mian mansaketon,My handbag has been stolen.,ハンドバッグを盗まれてしまいました。,我的手提包被偷了。,제 핸드백이 도난당했어요.,Мою сумку украли.
 814,4,Intermediate 2,Emergencies,At the Police Station,Kiel tio okazis?,How did that happen?,どうしてそうなったのですか？,这是怎么回事？,어떻게 그런 일이 일어난 거예요?,Как это случилось?
-815,4,Intermediate 2,Emergencies,At the Police Station,Je kioma horo tio okazis?,At what time did it happen?,それは何時に起こりましたか？,它是什么时候发生的？,그 일이 언제 일어났나요?,В какое время это случилось?
+815,4,Intermediate 2,Emergencies,At the Police Station,Je kioma horo tio okazis?,At what time did it happen?,それは何時に起こりましたか？,这件事是几点发生的？,그 일은 몇 시에 일어났나요?,В какое время это случилось?
 816,6,Advanced 1,Emergencies,At the Police Station,Bonvolu plenigi raporton pri ŝtelo,Please fill in a theft report.,盗難届を記入してください。,请填写一份失窃报告。,도난 신고서를 작성해 주세요.,"Пожалуйста, заполните заявление о краже."
 817,8,Advanced 3,Emergencies,At the Police Station,Ĉu vi povas priskribi lin?,Can you describe him?,彼について説明していただけますか？,你能描述一下他吗？,그분에 대해 설명해 주실 수 있나요?,Вы можете его описать?
 818,8,Advanced 3,Emergencies,At the Police Station,"Ne zorgu, ni kaptos lin","Don't worry, we'll catch him.",心配しないで、必ず彼を捕まえます。,别担心，我们一定会抓到他。,"걱정하지 마세요, 우리가 그를 잡을 거예요.","Не волнуйтесь, мы его поймаем."
@@ -671,7 +671,7 @@
 825,8,Advanced 3,Emergencies,At the Police Station,Ĉu vi vidis ilin antaŭe?,Have you seen them before?,以前に彼らを見たことがありますか？,你以前见过他们吗？,예전에 본 적 있으세요?,Вы видели их раньше?
 826,9,Expert 1,Emergencies,At the Police Station,Ni penos fari lian portreton laŭ priskribo,We'll try to make his photofit.,彼の似顔絵を作成してみます。,我们会尝试绘制他的模拟画像。,그의 몽타주를 만들어 보겠습니다.,Мы попытаемся составить его фоторобот.
 827,10,Expert 2,Emergencies,At the Police Station,Ĉu vi turnis vin al la oficejo pri perditaj aĵoj?,Have you checked the lost property?,遺失物取扱所は確認しましたか？,你查过失物招领处了吗？,분실물 보관소를 확인해 보셨나요?,Вы обращались в бюро находок?
-828,9,Expert 1,Emergencies,At the Police Station,Vi devas skribi oficialan raporton,You have to make an official report.,公式な報告書を作成してください。,你需要提交一份正式报告。,공식 보고서를 작성해야 합니다.,Вы должны написать официальное заявление.
+828,9,Expert 1,Emergencies,At the Police Station,Vi devas skribi oficialan raporton,You have to make an official report.,公式な報告書を作成してください。,你需要写一份正式报告。,공식 보고서를 작성해야 합니다.,Вы должны написать официальное заявление.
 829,9,Expert 1,Emergencies,At the Police Station,Oni vokis min kiel atestanton,I was called as a witness.,証人として呼ばれました。,我被叫去作证。,저는 증인으로 불려왔어요.,Меня вызвали в качестве свидетеля.
 830,10,Expert 2,Emergencies,At the Police Station,"Mi estas konvinkita, ke ŝi estas senkulpa",I'm convinced that she's innocent.,彼女が無実だと確信しています。,我相信她是无辜的。,저는 그녀가 무죄라고 확신해요.,"Я уверен, что она невиновна."
 831,10,Expert 2,Emergencies,At the Police Station,Mi ŝatus peti kopion de la dokumento,I would like to request a copy of the document.,書類のコピーをお願いしたいのですが。,我想申请一份该文件的副本。,문서 사본을 요청하고 싶습니다.,Я хочу запросить копию документа.
@@ -847,7 +847,7 @@
 1001,5,Intermediate 3,Making Friends,Family & Relationships,"Jes, mi havas novnaskitan bebon","Yes, I've got a newborn baby.",はい、赤ちゃんが生まれました。,是的，我刚刚有了一个新生儿。,"네, 저에게 갓 태어난 아기가 있어요.","Да, у меня новорождённый."
 1002,5,Intermediate 3,Making Friends,Family & Relationships,Mi havas ĝemelojn,I've got twins.,双子がいます。,我有一对双胞胎。,저는 쌍둥이를 키우고 있어요.,У меня близнецы.
 1003,5,Intermediate 3,Making Friends,Family & Relationships,Mi estas graveda,I'm pregnant.,妊娠しています。,我怀孕了。,저 임신했어요.,Я беременна.
-1004,6,Advanced 1,Making Friends,Family & Relationships,Ĉu ĉi tiu viro estas via proksima parenco?,Is this man a close relative of yours?,この男性はあなたのご親族ですか？,这位先生是你的近亲吗？,이 남성이 당신의 가까운 친척인가요?,Этот мужчина - твой близкий родственник?
+1004,6,Advanced 1,Making Friends,Family & Relationships,Ĉu ĉi tiu viro estas via proksima parenco?,Is this man a close relative of yours?,この男性はあなたの近い親戚ですか？,这位先生是你的近亲吗？,이 남성이 당신의 가까운 친척인가요?,Этот мужчина - твой близкий родственник?
 1005,6,Advanced 1,Making Friends,Family & Relationships,Tio estas lia patro,This is his father.,こちらが彼のお父さんです。,这是他的父亲。,이분이 그의 아버지입니다.,Это его отец.
 1006,9,Expert 1,Making Friends,Family & Relationships,Ĉu vi estas amiko de Danielo?,Are you Daniel's friend?,ダニエルさんのご友人ですか？,你是丹尼尔的朋友吗？,당신은 다니엘의 친구인가요?,Ты друг Дэниела?
 1007,7,Advanced 2,Making Friends,Family & Relationships,Ĉu vi havas koramikinon?,Have you got a girlfriend?,彼女はいますか？,你有女朋友吗？,여자친구가 있으신가요?,У тебя есть девушка?
@@ -1052,7 +1052,7 @@
 1206,5,Intermediate 3,Dating,Asking Someone out,Kio pri hodiaŭ?,How about today?,今日はどうですか？,今天怎么样？,오늘은 어떠세요?,Как насчёт сегодня?
 1207,5,Intermediate 3,Dating,Asking Someone out,Hm. Mi pensos pri tio,Hmm. I'll think about it.,うーん、ちょっと考えてみます。,嗯，我再考虑一下。,"음, 좀 더 생각해 볼게요.",Хм. Я подумаю об этом.
 1208,5,Intermediate 3,Dating,Asking Someone out,Ĉu vi havas amrilaton kun iu?,Are you seeing anyone?,お付き合いしている方はいますか？,你现在有在交往的人吗？,혹시 만나고 있는 사람이 있나요?,Ты с кем-нибудь встречаешься?
-1209,6,Advanced 1,Dating,Asking Someone out,"Ĉu ĝenas vin, se mi aliĝos al vi?",Do you mind if I join you?,ご一緒してもよろしいですか？,你介意我加入你们吗？,제가 함께해도 괜찮을까요?,"Вы не против, если я присоединюсь к вам?"
+1209,6,Advanced 1,Dating,Asking Someone out,"Ĉu ĝenas vin, se mi aliĝos al vi?",Do you mind if I join you?,私もご一緒したら、ご迷惑でしょうか？,你介意我加入你们吗？,제가 함께하면 불편하실까요?,"Вы не против, если я присоединюсь к вам?"
 1210,6,Advanced 1,Dating,Asking Someone out,Mi regalos vin per trinkaĵo,I'll treat you to a drink.,一杯ごちそうします。,我请你喝一杯。,제가 한 잔 살게요.,Я угощу вас напитком.
 1211,6,Advanced 1,Dating,Asking Someone out,Ni parolu plu dum la tagmanĝo,Let's talk more at lunch.,お昼にもっと話しましょう。,我们午餐时再详细聊聊。,점심시간에 더 이야기해요.,Давай поговорим ещё за обедом.
 1212,6,Advanced 1,Dating,Asking Someone out,Ni trovu agrablan lokon kien iri,Let's find a nice place to go.,どこか素敵な場所を探しましょう。,我们找个好地方去吧。,어디 좋은 곳을 찾아가 봐요.,Давай найдём приятное местечко.
@@ -2319,7 +2319,7 @@
 2473,1,Beginner 1,Other Transport,On the Bus or Train,"Haltu ĉi tie, mi petas!","Stop here, please!",ここで止めてください。,请在这里停一下！,여기서 멈춰 주세요!,"Остановите здесь, пожалуйста!"
 2474,1,Beginner 1,Other Transport,On the Bus or Train,"Ĉe la sekva haltejo, mi petas","Next stop, please.",次、お願いします。,请在下一站停车。,다음 정류장에서 내려 주세요.,"На следующей остановке, пожалуйста."
 2475,2,Beginner 2,Other Transport,On the Bus or Train,Ĉu ĉi tiu loko estas libera?,Is this seat free?,この席、空いていますか？,这个座位有人吗？,이 자리 비어 있나요?,Это место свободно?
-2476,2,Beginner 2,Other Transport,On the Bus or Train,"Ĉu vi kontraŭas, se mi sidiĝos ĉi tie?",Do you mind if I sit here?,こちらに座ってもよろしいですか？,你介意我坐这里吗？,여기 앉아도 될까요?,"Не возражаете, если я здесь присяду?"
+2476,2,Beginner 2,Other Transport,On the Bus or Train,"Ĉu vi kontraŭas, se mi sidiĝos ĉi tie?",Do you mind if I sit here?,こちらに座ったら、ご迷惑でしょうか？,你介意我坐这里吗？,제가 여기 앉으면 불편하실까요?,"Не возражаете, если я здесь присяду?"
 2477,2,Beginner 2,Other Transport,On the Bus or Train,"Ne, mi ne kontraŭas","No, I don't mind.",いいえ、気にしません。,没关系，我不介意。,"아니요, 괜찮아요.","Нет, я не возражаю."
 2478,3,Intermediate 1,Other Transport,On the Bus or Train,Kiu haltejo estas ĉi tiu?,What's this stop?,ここは何という停留所ですか。,这是哪一站？,여기가 무슨 정류장이에요?,Что это за остановка?
 2479,2,Beginner 2,Other Transport,On the Bus or Train,Sekva haltejo: Stokholmo,Next stop: Stockholm.,次の停留所はストックホルムです。,下一站：斯德哥尔摩。,다음 정류장은 스톡홀름입니다.,Следующая остановка - Стокгольм.
@@ -2391,7 +2391,7 @@
 2545,6,Advanced 1,Other Transport,Taxi,Ĉi tio estas por vi,This is for you.,これはどうぞ。,这是给你的。,이거 드릴게요.,Это вам.
 2546,7,Advanced 2,Other Transport,Taxi,Sekvu tiun aŭton!,Follow that car!,あの車を追ってください！,跟上那辆车！,저 차를 따라가세요!,Следуйте за той машиной!
 2547,10,Expert 2,Other Transport,Taxi,Estas flughavena krompago,There's an airport surcharge.,空港割増料金がかかります。,有机场附加费。,공항 할증료가 있습니다.,Есть дополнительный аэропортовый сбор.
-2548,5,Intermediate 3,Other Transport,Taxi,Ĉu vi povus sendi taksion?,Could you send a taxi?,タクシーを呼んでいただけますか？,您能叫一辆出租车吗？,택시를 불러 주시겠어요?,Вы можете прислать такси?
+2548,5,Intermediate 3,Other Transport,Taxi,Ĉu vi povus sendi taksion?,Could you send a taxi?,タクシーを1台こちらに回していただけますか？,您能派一辆出租车过来吗？,택시 한 대를 이쪽으로 보내 주시겠어요?,Вы можете прислать такси?
 2549,7,Advanced 2,Other Transport,Taxi,Kien vi ŝatus iri?,Where would you like to go?,どこに行きたいですか？,你想去哪里？,어디로 가고 싶으세요?,Куда бы вы хотели поехать?
 2550,7,Advanced 2,Other Transport,Taxi,Mi veturas al la Rockefeller-Centro,I'm going to Rockefeller Centre.,ロックフェラーセンターに行きます。,我要去洛克菲勒中心。,저는 록펠러 센터에 갈 거예요.,Я еду в Рокфеллеровский центр.
 2551,10,Expert 2,Other Transport,Taxi,Mi estas ĉe la angulo de Oxford-strato kaj Tottenham-Court-vojo,I'm at the corner of Oxford Street and Tottenham Court Road.,オックスフォード・ストリートとトッテナム・コート・ロードの角にいます。,我在牛津街和托特纳姆宫路的交叉口。,저는 옥스퍼드 스트리트와 토트넘 코트 로드가 만나는 모퉁이에 있어요.,Я на углу Оксфорд-стрит и Тоттенхэм-Корт-роуд.
@@ -2461,7 +2461,7 @@
 2615,4,Intermediate 2,Hotel,Asking about Facilities,Ĉu vi permesas hejmbestojn?,Do you allow pets?,ペット同伴は可能ですか？,允许携带宠物吗？,반려동물 동반이 가능한가요?,Вы разрешаете проживание с домашними животными?
 2616,4,Intermediate 2,Hotel,Asking about Facilities,Ĉu ĉi tie estas naĝejo?,Is there a swimming pool?,プールはありますか？,有游泳池吗？,수영장이 있나요?,Здесь есть бассейн?
 2617,4,Intermediate 2,Hotel,Asking about Facilities,Ĉu estas lavservo?,Is there a laundry service?,ランドリーサービスはありますか？,有洗衣服务吗？,세탁 서비스가 있나요?,Здесь есть услуга прачечной?
-2618,8,Advanced 3,Hotel,Asking about Facilities,Ĉu estas trinkejeto en mia ĉambro?,Is there a minibar in my room?,部屋にミニバーはありますか？,我的房间里有迷你吧吗？,제 방에 미니바가 있나요?,В моём номере есть мини-бар?
+2618,8,Advanced 3,Hotel,Asking about Facilities,Ĉu en mia ĉambro estas fridujeto kun trinkaĵoj?,Is there a minibar in my room?,部屋にミニバーはありますか？,我的房间里有迷你吧吗？,제 방에 미니바가 있나요?,В моём номере есть мини-бар?
 2619,8,Advanced 3,Hotel,Asking about Facilities,Ĉu vi havas ĉambron por fumantoj?,Have you got a smoking room?,喫煙できるお部屋はありますか？,请问有吸烟房吗？,흡연 가능한 객실이 있나요?,У вас есть номер для курящих?
 2620,5,Intermediate 3,Hotel,Asking about Facilities,Ĉu en la ĉambro estas televidilo?,Has the room got a television?,お部屋にテレビはありますか？,房间里有电视吗？,객실에 텔레비전이 있나요?,В номере есть телевизор?
 2621,8,Advanced 3,Hotel,Asking about Facilities,Ĉu vi havas ĉambroservon?,Have you got room service?,ルームサービスはございますか？,请问有客房送餐服务吗？,룸서비스가 있나요?,У вас есть обслуживание номеров?
@@ -2521,7 +2521,7 @@
 2675,8,Advanced 3,Hotel,Booking a Room,Tio estas iom pli ol mi volis pagi,That's a bit more than I wanted to pay.,思っていたより少し高いですね。,这个价格比我预期的要高一些。,제가 생각했던 것보다 조금 비싸네요.,"Это немного больше, чем я хотел заплатить."
 2676,8,Advanced 3,Hotel,Booking a Room,Ĉu vi povus fari al mi rabaton?,Could you offer me any discount?,何か割引していただけますか？,可以给我一些优惠吗？,할인해 주실 수 있나요?,Вы могли бы сделать мне скидку?
 2677,8,Advanced 3,Hotel,Booking a Room,Ni proponas specialajn tarifojn por longdaŭra restado,We offer special rates for extended stays.,長期滞在のお客様には特別料金をご用意しております。,长住可享特惠价格。,장기 투숙 고객님께는 특별 요금을 제공합니다.,Мы предлагаем специальные тарифы на длительное пребывание.
-2678,6,Advanced 1,Hotel,Booking a Room,Ĉu mi povus noti la numeron de via kreditkarto?,Could I take your credit card number?,クレジットカード番号を教えていただけますか。,请问可以提供您的信用卡号码吗？,신용카드 번호를 알려주실 수 있나요?,Я могу записать номер вашей кредитной карты?
+2678,6,Advanced 1,Hotel,Booking a Room,Ĉu mi povus noti la numeron de via kreditkarto?,Could I take your credit card number?,クレジットカードの番号を控えてもよろしいですか？,请问我可以记下您的信用卡号码吗？,신용카드 번호를 적어 두어도 될까요?,Я могу записать номер вашей кредитной карты?
 2679,6,Advanced 1,Hotel,Booking a Room,Mi ŝatus ĉambron por nefumantoj,I would like a non-smoking room.,禁煙の部屋をお願いします。,我想要一间无烟房。,금연 객실로 부탁드립니다.,Я бы хотела номер для некурящих.
 2680,8,Advanced 3,Hotel,Booking a Room,Mi ŝatus ĉambron kun du litoj,I would like a room with two beds.,ベッドが2台ある部屋をお願いします。,我想要一间有两张床的房间。,침대 두 개가 있는 방으로 부탁합니다.,Я бы хотел номер с двумя кроватями.
 2681,10,Expert 2,Hotel,Booking a Room,Ni bezonas unu duoblan ĉambron kun aldona lito,We need one double room with an extra bed.,エキストラベッド付きのダブルルームを1部屋お願いします。,我们需要一间双人房，并加一张床。,더블룸에 엑스트라 베드가 하나 추가된 객실이 필요합니다.,Нам нужен один двухместный номер с дополнительной кроватью.
@@ -2605,7 +2605,7 @@
 2759,10,Expert 2,Hotel,During Your Stay,Ĉu vi bonvolus sendi ĉi tiujn vestaĵojn al la lavejo?,Would you please send these clothes to the laundry?,これらの服をクリーニングに出していただけますか。,请帮我把这些衣服送去洗衣店。,이 옷들을 세탁소에 보내주시겠어요?,"Не могли бы вы, пожалуйста, отправить эту одежду в прачечную?"
 2760,10,Expert 2,Hotel,During Your Stay,Ĉu vi bonvolus esti singarda kun ĉi tiuj bluzoj?,Would you please be careful with these blouses?,これらのブラウスを丁寧に扱っていただけますか。,请您小心处理这些女式衬衫。,이 블라우스들을 조심히 다뤄 주시겠어요?,"Не могли бы вы, пожалуйста, быть осторожным с этими блузками?"
 2761,10,Expert 2,Hotel,During Your Stay,Ĉu vi purigos kaj glados ĉi tiun kostumon?,Will you clean and press this suit?,このスーツをクリーニングしてアイロンをかけていただけますか？,您能帮我把这套西装清洗并熨烫一下吗？,이 정장을 세탁하고 다림질해 주시겠어요?,Вы почистите и отгладите этот костюм?
-2762,10,Expert 2,Hotel,During Your Stay,Ĉu vi povas gladi ĉi tiujn pantalonojn dum mi atendas?,Can you press these trousers while I wait?,このズボンを待っている間にアイロンをかけてもらえますか？,你能趁我等的时候帮我烫一下这条裤子吗？,제가 기다리는 동안 이 바지 다려주실 수 있나요?,Вы можете погладить эти брюки пока я жду?
+2762,10,Expert 2,Hotel,During Your Stay,Ĉu vi povas gladi ĉi tiujn pantalonojn dum mi atendas?,Can you press these trousers while I wait?,私が待っている間に、このズボンにアイロンをかけてもらえますか？,你能趁我等的时候帮我烫一下这条裤子吗？,제가 기다리는 동안 이 바지 다려주실 수 있나요?,Вы можете погладить эти брюки пока я жду?
 2763,10,Expert 2,Hotel,During Your Stay,Kiam mi povos rehavi miajn vestojn?,When can I have my clothes back?,服はいつ返してもらえますか？,我什么时候能拿回我的衣服？,제 옷을 언제 돌려받을 수 있을까요?,Когда я смогу получить одежду обратно?
 2764,10,Expert 2,Hotel,During Your Stay,"Pardonu, sed ĉi tie estas neniu kun tia nomo","Sorry, but there's no one here by that name.",申し訳ありませんが、そのようなお名前の方はこちらにはおりません。,抱歉，这里没有这个人。,"죄송하지만, 여기에는 그 이름을 가진 분이 없습니다.","Извините, но здесь нет никого с таким именем."
 2765,3,Intermediate 1,Hotel,Checking out,Mi ŝatus elregistriĝi,I'd like to check out.,チェックアウトをお願いします。,我想办理退房。,체크아웃 하려고 합니다.,Я бы хотел выехать.
@@ -3290,7 +3290,7 @@
 3444,10,Expert 2,Shopping,Clothes,"Ne, oni devas ilin kemie purigi","No, they have to be dry-cleaned.",いいえ、それらはクリーニングに出さなければなりません。,不行，这些必须干洗。,"아니요, 반드시 드라이클리닝해야 해요.","Нет, их нужно сдавать в химчистку."
 3445,8,Advanced 3,Shopping,Clothes,Mi revenos poste,I will come back later.,また後で戻ってきます。,我待会儿再来。,나중에 다시 올게요.,Я вернусь попозже.
 3446,4,Intermediate 2,Shopping,Clothes,Lavu aparte,Wash separately,他のものと分けて洗ってください。,请单独清洗,따로 세탁하세요.,Стирать отдельно
-3447,4,Intermediate 2,Shopping,Clothes,Lavu inversigite,Wash inside out,裏返して洗ってください,请翻面清洗,뒤집어서 세탁하세요.,"Стирать, вывернув наизнанку"
+3447,4,Intermediate 2,Shopping,Clothes,Inversigu la veston antaŭ ol lavi ĝin,Wash inside out,裏返して洗ってください,请翻面清洗,뒤집어서 세탁하세요.,"Стирать, вывернув наизнанку"
 3448,6,Advanced 1,Shopping,Clothes,"Mi nur rigardas, dankon","I'm just browsing, thanks.",見ているだけです、ありがとうございます。,我只是随便看看，谢谢。,"그냥 둘러보고 있어요, 감사합니다.","Я просто смотрю, спасибо."
 3449,8,Advanced 3,Shopping,Clothes,Kian grandecon havas ĉi tiu ŝorto?,What size are these shorts?,このショートパンツのサイズは何ですか？,这条短裤是什么尺码？,이 반바지 사이즈가 어떻게 되나요?,Какого размера эти шорты?
 3450,8,Advanced 3,Shopping,Clothes,Ĉu ili estas samaj?,Are they the same?,同じですか？,它们是一样的吗？,같은 건가요?,Они одинаковые?
@@ -3547,7 +3547,7 @@
 3701,3,Intermediate 1,Shopping,At the Bookshop & Florist's,Tio estas tro multe,That's too many.,多すぎます。,太多了。,그건 너무 많아요.,Слишком много.
 3702,6,Advanced 1,Shopping,At the Bookshop & Florist's,Kiom kostas bukedeto da tulipoj?,How much is a bunch of tulips?,チューリップの花束はおいくらですか？,一束郁金香多少钱？,튤립 한 다발은 얼마인가요?,Сколько стоит букетик тюльпанов?
 3703,3,Intermediate 1,Shopping,At the Bookshop & Florist's,Mi ŝatus bukedon da narcisoj,I'd like a bunch of daffodils.,水仙の花束をお願いします。,我想要一束水仙花。,수선화 한 다발 주세요.,Я бы хотела букет нарциссов.
-3704,3,Intermediate 1,Shopping,At the Bookshop & Florist's,Ĉu vi havas lekantojn?,Have you got any daisies?,デイジーはありますか？,你们有雏菊吗？,데이지 꽃이 있나요?,У вас есть маргаритки?
+3704,3,Intermediate 1,Shopping,At the Bookshop & Florist's,Ĉu vi havas lekantetojn?,Have you got any daisies?,デイジーはありますか？,你们有雏菊吗？,데이지 꽃이 있나요?,У вас есть маргаритки?
 3705,4,Intermediate 2,Shopping,At the Bookshop & Florist's,Kie estas la plej proksima gazetkiosko?,Where is the nearest newsstand?,一番近い新聞スタンドはどこですか？,最近的书报亭在哪里？,가장 가까운 신문 가판대가 어디에 있나요?,Где ближайший газетный киоск?
 3706,4,Intermediate 2,Shopping,At the Bookshop & Florist's,Kie mi povas trovi infanlibrojn?,Where can I find any children's books?,子どもの本はどこにありますか？,儿童书在哪里？,어린이 책은 어디에서 찾을 수 있나요?,Где я могу найти детские книги?
 3707,4,Intermediate 2,Shopping,At the Bookshop & Florist's,Mi bezonas dulingvan vortaron,I need a bilingual dictionary.,二か国語辞典が必要です。,我需要一本双语词典。,저는 이중 언어 사전이 필요해요.,Мне нужен двуязычный словарь.
@@ -3947,7 +3947,7 @@
 4101,9,Expert 1,Leisure Time,Music,"Jes, mi ludis pianon dum kvin jaroj","Yes, I've played the piano for five years.",はい、5年間ピアノを弾いていました。,是的，我已经弹钢琴五年了。,"네, 저는 피아노를 5년 동안 쳤어요.","Да, я играла на фортепиано пять лет."
 4102,10,Expert 2,Leisure Time,Music,Kiu estas via plej ŝatata pianisto?,Who is your favourite pianist?,あなたの好きなピアニストは誰ですか？,你最喜欢的钢琴家是谁？,당신이 가장 좋아하는 피아니스트는 누구인가요?,Кто твой любимый пианист?
 4103,10,Expert 2,Leisure Time,Music,Kiu prezentas la programon?,Who is presenting the programme?,この公演の司会は誰ですか？,谁在主持这个节目？,프로그램을 진행하는 사람은 누구인가요?,Кто ведёт программу?
-4104,10,Expert 2,Leisure Time,Music,Mi estis invitita aŭskulti simfonian orkestron,I was invited to hear a symphony orchestra.,交響楽団の演奏を聴きに招待されました。,我受邀去听了一场交响乐团的演出。,저는 교향악단 연주회를 들으러 초대받았어요.,Меня пригласили послушать симфонический оркестр.
+4104,10,Expert 2,Leisure Time,Music,Mi estis invitita aŭskulti simfonian orkestron,I was invited to hear a symphony orchestra.,交響楽団の演奏を聴きに招待されました。,我受邀去听交响乐团的演出。,저는 교향악단 연주회를 들으러 초대받았어요.,Меня пригласили послушать симфонический оркестр.
 4105,10,Expert 2,Leisure Time,Music,Ŝi volas iri al koncerto de popolmuziko,She wants to go to a folk music concert.,彼女はフォーク音楽のコンサートに行きたがっています。,她想去听一场民谣音乐会。,그녀는 포크 음악 콘서트에 가고 싶어해요.,Она бы хотела пойти на концерт фольклорной музыки.
 4106,1,Beginner 1,Leisure Time,Going Camping,Ĉu mi povas tendumi ĉi tie?,Can I camp here?,ここでキャンプをしてもいいですか？,这里可以露营吗？,여기서 캠핑해도 되나요?,Я могу разбить здесь лагерь?
 4107,1,Beginner 1,Leisure Time,Going Camping,Ĉi tie estas tro sune,It's too sunny here.,ここは日差しが強すぎます。,这里阳光太强了。,여기는 햇빛이 너무 강해요.,Здесь слишком солнечно.
@@ -4283,7 +4283,7 @@
 4437,6,Advanced 1,Services,At the Tailor's,Ĉu vi povas fliki ĉi tiun truon?,Can you patch this hole?,この穴をふさげますか？,你能把这个洞补上吗？,이 구멍을 메꿔줄 수 있나요?,Вы можете поставить заплатку на эту дырку?
 4438,7,Advanced 2,Services,At the Tailor's,Ĉu vi povus mezuri mian talion?,Could you measure my waist?,ウエストを測ってもらえますか？,你能帮我量一下腰围吗？,제 허리둘레를 재주실 수 있나요?,Вы можете измерить мне талию?
 4439,7,Advanced 2,Services,At the Tailor's,Ĉu vi alĝustigos la longon?,Will you adjust the length?,長さを調整していただけますか？,可以帮我调整长度吗？,길이를 조정해 주시겠어요?,Вы подгоните длину?
-4440,7,Advanced 2,Services,At the Tailor's,Ĝi estos preta post semajno,It will be ready in a week.,1週間で仕上がります。,一周后就会准备好。,일주일 안에 준비될 거예요.,Она будет готова через неделю.
+4440,7,Advanced 2,Services,At the Tailor's,Ĝi estos preta post semajno,It will be ready in a week.,1週間で仕上がります。,一周后就会准备好。,일주일 후에 준비될 거예요.,Она будет готова через неделю.
 4441,9,Expert 1,Services,At the Tailor's,Bonvolu montri al mi vian prezliston,"Show me a list of your rates, please.",料金表を見せていただけますか。,请给我看一下您的收费标准。,요금 목록을 보여주세요.,"Покажите мне прейскурант, пожалуйста."
 4442,8,Advanced 3,Services,At the Tailor's,Mi ŝatus laŭmezuran kostumon,I would like a custom-made suit.,オーダーメイドのスーツを作りたいのですが。,我想定制一套西装。,맞춤 정장을 주문하고 싶어요.,Я бы хотел сшить костюм на заказ.
 4443,8,Advanced 3,Services,At the Tailor's,Kiam vi ŝatus ĝin ricevi?,When would you like to have it?,いつご希望ですか？,您希望什么时候拿到？,언제 받으시길 원하시나요?,Когда вы бы хотели его получить?
@@ -4445,11 +4445,11 @@
 4599,7,Advanced 2,Health,Diseases,Kiaj estas viaj simptomoj?,What are your symptoms?,どのような症状がありますか？,你有哪些症状？,어떤 증상이 있으신가요?,Какие у вас симптомы?
 4600,7,Advanced 2,Health,Diseases,Mi havas gorĝdoloron,I've got a sore throat.,喉が痛いです。,我喉咙疼。,목이 아파요.,У меня болит горло.
 4601,7,Advanced 2,Health,Diseases,Mi havas ŝvelintan maleolon,I've got a swollen ankle.,足首が腫れています。,我的脚踝肿了。,발목이 부었어요.,У меня опухла лодыжка.
-4602,7,Advanced 2,Health,Diseases,Mi havas doloron en la brusto,I've got a pain in my chest.,胸が痛みます。,我胸口有点疼。,가슴에 통증이 있어요.,У меня боль в груди.
+4602,7,Advanced 2,Health,Diseases,Mi havas doloron en la brusto,I've got a pain in my chest.,胸が痛みます。,我胸口疼。,가슴에 통증이 있어요.,У меня боль в груди.
 4603,8,Advanced 3,Health,Diseases,Mi havas kormalsanon,I've got a heart condition.,心臓に持病があります。,我有心脏病。,저는 심장 질환이 있어요.,У меня заболевание сердца.
 4604,8,Advanced 3,Health,Diseases,Mi havas tre malmulte da energio,I've got very little energy.,ほとんど力が出ません。,我几乎没有什么力气。,기운이 거의 없어요.,У меня почти нет сил.
 4605,8,Advanced 3,Health,Diseases,Mi havas stomakan perturbon,I have got an upset stomach.,お腹の調子が悪いです。,我肚子不舒服。,배탈이 났어요.,У меня расстройство желудка.
-4606,8,Advanced 3,Health,Diseases,Mi havas doloron en la dorso,I have got a pain in my back.,背中が痛いです。,我背部有点疼。,등이 아파요.,У меня болит спина.
+4606,8,Advanced 3,Health,Diseases,Mi havas doloron en la dorso,I have got a pain in my back.,背中が痛いです。,我背部疼。,등이 아파요.,У меня болит спина.
 4607,8,Advanced 3,Health,Diseases,Mi ne havas apetiton,I haven't got any appetite.,食欲がありません。,我一点食欲都没有。,식욕이 없어요.,У меня нет аппетита.
 4608,9,Expert 1,Health,Diseases,Mi malfacile spiras,I'm having difficulty breathing.,息がしづらいです。,我呼吸困难。,숨쉬기가 힘들어요.,Мне трудно дышать.
 4609,10,Expert 2,Health,Diseases,"Mi pensas, ke tio estas pro la varmego",I think it's the heat.,暑さのせいだと思います。,我觉得是因为天气太热了。,아마 더위 때문인 것 같아요.,"Думаю, это из-за жары."
@@ -4677,7 +4677,7 @@
 4831,9,Expert 1,Communication Means,Phone,Kio estas la telefona kodo de Venezuelo?,What is the country code for Venezuela?,ベネズエラの国番号は何ですか？,委内瑞拉的国家区号是多少？,베네수엘라의 국가 번호는 무엇인가요?,Какой телефонный код у Венесуэлы?
 4832,9,Expert 1,Communication Means,Phone,Mi ŝatus telefoni al Seulo,I'd like to make a call to Seoul.,ソウルに電話をかけたいのですが。,我想打个电话到首尔。,서울로 전화하고 싶어요.,Я бы хотела позвонить в Сеул.
 4833,9,Expert 1,Communication Means,Phone,De kie vi telefonas?,Where are you calling from?,どちらからお電話いただいていますか？,您是从哪里打来的？,어디에서 전화하셨나요?,Откуда вы звоните?
-4834,3,Intermediate 1,Communication Means,Phone Calls at Work,Ĉu iu telefonis al mi?,Did anyone call me?,私に電話がありましたか？,有人找我吗？,누가 저에게 전화했나요?,Кто-нибудь мне звонил?
+4834,3,Intermediate 1,Communication Means,Phone Calls at Work,Ĉu iu telefonis al mi?,Did anyone call me?,私に電話がありましたか？,有人给我打过电话吗？,누가 저에게 전화했나요?,Кто-нибудь мне звонил?
 4835,2,Beginner 2,Communication Means,Phone Calls at Work,Ĉu mi povas retelefoni al vi?,Can I call you back?,折り返しお電話してもよろしいですか？,我可以稍后给你回电吗？,제가 다시 전화드려도 될까요?,Я могу перезвонить вам?
 4836,2,Beginner 2,Communication Means,Phone Calls at Work,Dankon pro via voko,Thank you for calling.,お電話ありがとうございます。,感谢您的来电。,전화해 주셔서 감사합니다.,Спасибо за звонок.
 4837,3,Intermediate 1,Communication Means,Phone Calls at Work,"Mi transdonos la mesaĝon, ke vi telefonis",I'll say that you called.,お電話があったことをお伝えします。,我会转告你来过电话。,전화하셨다고 전해드릴게요.,"Я передам, что вы звонили."
