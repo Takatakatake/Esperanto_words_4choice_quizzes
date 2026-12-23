@@ -2,12 +2,15 @@
 
 // Within each group, the translations can overlap in a standalone quiz.
 // Use stable PhraseIDs so wording edits keep both variants available to study.
+// Omit languages when the overlap affects all three translations.
 const AMBIGUOUS_SENTENCE_GROUPS = [
-  [193, 204],         // Amuziĝu! / Bonan amuzon!
-  [198, 199],         // Sanon! / Resaniĝu baldaŭ!
-  [610, 617],         // povas / povus helpi min
-  [1241, 1268],       // Ne tuŝu min! / Forigu viajn manojn de mi!
-  [3000, 3037, 3043], // Recommendations and house specials
+  { ids: [193, 204] },         // Amuziĝu! / Bonan amuzon!
+  { ids: [198, 199] },         // Sanon! / Resaniĝu baldaŭ!
+  { ids: [610, 617] },         // povas / povus helpi min
+  { ids: [799, 815], languages: ["zh", "ko"] },   // Kiam / Je kioma horo
+  { ids: [1199, 1209], languages: ["ja", "ko"] }, // Ĉu mi povas / Ĉu ĝenas vin
+  { ids: [1241, 1268] },       // Ne tuŝu min! / Forigu viajn manojn de mi!
+  { ids: [3000, 3037, 3043] }, // Recommendations and house specials
 ];
 
 function isRecord(value) {
@@ -42,13 +45,15 @@ export function buildLocalizedQuestion({
     return null;
   }
   const ambiguousGroup = mode === "sentence"
-    ? AMBIGUOUS_SENTENCE_GROUPS.find((ids) => ids.includes(correct.id))
+    ? AMBIGUOUS_SENTENCE_GROUPS.find(({ ids, languages }) => (
+      ids.includes(correct.id) && (!languages || languages.includes(targetLang))
+    ))
     : undefined;
   const wrongOptions = [];
   const seenDisplays = new Set([displayText(correct)]);
   for (const entry of shuffled(wrongPool, rng)) {
     // Skip after shuffling to keep the random sequence for later questions.
-    if (ambiguousGroup?.includes(entry.id)) {
+    if (ambiguousGroup?.ids.includes(entry.id)) {
       continue;
     }
     const display = displayText(entry);

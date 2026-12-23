@@ -86,7 +86,7 @@ npm run version:mobile -- 2026-09-06-unified-learning
 
 JSONは `translations.ja` / `translations.zh` / `translations.ko` を含み、対象言語で同じ表示になる誤答選択肢を避けます。音声キャッシュは上限を設け、古いものから整理します。
 
-例文のうち、意味が近く複数の正解が成立しうる組は `mobile_app/quiz_questions.mjs` の `AMBIGUOUS_SENTENCE_GROUPS` に PhraseID で指定します。各表現を学べるよう、日中韓・両方向とも正解に対する誤答候補からだけ同じ組の他の文を外します。
+例文のうち、意味が近く複数の正解が成立しうる組は `mobile_app/quiz_questions.mjs` の `AMBIGUOUS_SENTENCE_GROUPS` に PhraseID で指定します。同じ組の他の文は両方向の誤答候補から外し、それぞれ正解として出題します。`languages` を指定するとその言語に限定され、省略すると日中韓の全言語に適用されます。対象の例は[2026年12月24日の変更記録](編集ログ/phrases_20261224.md)にあります。
 
 エスペラントの例文を直したら、変更した文の新しいキーで Spomenka 音声を生成し、`Esperanto例文5000文_収録音声/` と `mobile_app/sentence-audio/` に配置します。旧キーで保存された中断中の問題を再生できるように、差し替えた旧音声は `mobile_app/sentence-audio/legacy/` に1部残します。Drive に新音声を追加してから上記の `--with-drive-manifest` で対応表を更新します。詳しくは[2026年12月23日の変更記録](編集ログ/phrases_20261223.md)を参照してください。
 
