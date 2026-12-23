@@ -37,6 +37,39 @@ test("translation collisions cannot produce duplicate visible choices", () => {
   }), null);
 });
 
+test("each reviewed phrase stays a valid answer without its near-equivalents as distractors", () => {
+  const pairs = [
+    [193, 204], [198, 199], [610, 617], [1241, 1268],
+    [3000, 3037], [3000, 3043], [3037, 3043],
+  ];
+  for (const [a, b] of pairs) {
+    const entries = [a, b, 1, 2, 3].map((id, index) => ({ ...pool[index], id }));
+    for (const correct of entries.slice(0, 2)) {
+      for (const targetLang of ["ja", "zh", "ko"]) {
+        for (const direction of ["eo_to_ja", "ja_to_eo"]) {
+          // Preserve candidate order to force the ambiguous choice to the front.
+          const question = buildLocalizedQuestion({
+            mode: "sentence", correct, pool: entries, targetLang, direction, rng: () => 0.99,
+          });
+          assert.equal(question.options[question.answerIndex].id, correct.id);
+          const ids = question.options.map((entry) => entry.id);
+          assert.deepEqual(ids.sort((x, y) => x - y), [1, 2, 3, correct.id]);
+        }
+      }
+    }
+  }
+});
+
+test("a small pool cannot force an ambiguous answer or suppress unrelated questions", () => {
+  const entries = [193, 204, 1, 2].map((id, index) => ({ ...pool[index], id }));
+  const options = {
+    mode: "sentence", correct: entries[0], pool: entries, direction: "eo_to_ja", rng: () => 0.5,
+  };
+  assert.equal(buildLocalizedQuestion(options), null);
+  assert.equal(buildLocalizedQuestion({ ...options, correct: entries[2] }).options.length, 4);
+  assert.equal(buildLocalizedQuestion({ ...options, mode: "vocab" }).options.length, 4);
+});
+
 test("missing localized translations retain the existing Japanese fallback", () => {
   assert.equal(targetTextForLanguage({ ja: "互換の訳" }, "ko"), "互換の訳");
   assert.equal(targetTextForLanguage({

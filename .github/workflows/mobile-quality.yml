@@ -51,7 +51,8 @@ jobs:
         run: npm run validate:mobile-assets:quick
 
   browser-regressions:
-    runs-on: ubuntu-latest
+    # The locked Playwright version supports Chromium on Ubuntu 24.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
 
     steps:

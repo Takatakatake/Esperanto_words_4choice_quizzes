@@ -9,7 +9,7 @@ import { buildLocalizedQuestion } from "./quiz_questions.mjs";
 import { inspectLegacySession, commitLegacySessionImport, hasClassicMigrationProvenance, isLegacyScoreSaveBlocked } from "./legacy_session_migration.mjs";
 import { addToOutbox, matchesAccountResult, filterUserHistory, SerializedBridge, DurableScoreOutbox, canReplaceSession, persistPresentSession, isAccountCacheFresh, matchesScoreRecord, scoreRecordFromSession, hasConfirmedScoreEvidence } from "./learning_sync.mjs";
 
-const APP_VERSION = "2026-09-07-history-recovery-2";
+const APP_VERSION = "2026-12-23-phrases-1";
 const STORAGE_PREFIX = "esperanto-choice-mobile";
 const SESSION_KEY = `${STORAGE_PREFIX}:session:v2`;
 const SETTINGS_KEY = `${STORAGE_PREFIX}:settings:v2`;
@@ -3945,10 +3945,15 @@ function getAudioUrls(mode, option) {
   }
   const urls = [];
   const base = getAudioBaseUrl(mode);
+  const fileId = getAudioManifestFileId(mode, option.audioKey);
+  // Saved quizzes retain their original sentence text and recording key.
+  if (mode === "sentence" && !fileId && /^\d{4}_[a-z0-9_]+$/.test(option.audioKey)
+      && state.data.sentences.some((entry) => String(entry.id) === String(option.id) && entry.audioKey !== option.audioKey)) {
+    urls.push(`./sentence-audio/legacy/${option.audioKey}.wav`);
+  }
   if (base) {
     urls.push(encodeURI(`${base}${option.audioKey}.wav`));
   }
-  const fileId = getAudioManifestFileId(mode, option.audioKey);
   if (state.audioConfig.useDriveManifest && fileId) {
     urls.push(buildDriveAudioUrl(fileId));
   }

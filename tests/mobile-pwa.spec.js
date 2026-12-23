@@ -224,6 +224,33 @@ for (const direction of ["eo_to_ja", "ja_to_eo"]) {
   });
 }
 
+// Regular sessions store numeric IDs, imported classic sessions store strings.
+for (const id of [5001, "5001"]) {
+  test(`resumed quizzes play the saved wording with a ${typeof id} phrase ID`, async ({ page }) => {
+    const session = await startDuplicateProneSentenceSession(page, "eo_to_ja");
+    const question = session.questions[session.qIndex];
+    const eo = "Dek tridek";
+    const audioKey = "4846_dek_tridek";
+    const ja = "10時30分。";
+    Object.assign(question.options[question.answerIndex], {
+      id, eo, ja, translations: { ja }, audioKey, hasAudio: true,
+    });
+    Object.assign(question, { promptEo: eo, promptJa: ja });
+    // Seed on the new page after the previous page's beforeunload autosave.
+    await page.addInitScript((saved) => {
+      localStorage.setItem("esperanto-choice-mobile:session:v2", JSON.stringify(saved));
+    }, session);
+    await page.reload({ waitUntil: "networkidle" });
+    await expect(page.locator("#promptText")).toHaveText(eo);
+    const [response] = await Promise.all([
+      page.waitForResponse((res) => res.url().endsWith(`/sentence-audio/legacy/${audioKey}.wav`)),
+      page.locator("#promptAudioButton").click(),
+    ]);
+    expect([200, 206]).toContain(response.status());
+    expect(response.headers()["content-type"]).toMatch(/audio|octet-stream/);
+  });
+}
+
 test("mobile app can quiz with Chinese and Korean target translations", async ({ page, browser }) => {
   const appUrl = localAppUrl();
 
