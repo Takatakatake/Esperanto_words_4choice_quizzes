@@ -1,5 +1,15 @@
 // Pure question construction shared by the live UI and its regression tests.
 
+// Within each group, the translations can overlap in a standalone quiz.
+// Use stable PhraseIDs so wording edits keep both variants available to study.
+const AMBIGUOUS_SENTENCE_GROUPS = [
+  [193, 204],         // Amuziĝu! / Bonan amuzon!
+  [198, 199],         // Sanon! / Resaniĝu baldaŭ!
+  [610, 617],         // povas / povus helpi min
+  [1241, 1268],       // Ne tuŝu min! / Forigu viajn manojn de mi!
+  [3000, 3037, 3043], // Recommendations and house specials
+];
+
 function isRecord(value) {
   return value !== null && typeof value === "object" && !Array.isArray(value);
 }
@@ -31,9 +41,16 @@ export function buildLocalizedQuestion({
   if (wrongPool.length < 3) {
     return null;
   }
+  const ambiguousGroup = mode === "sentence"
+    ? AMBIGUOUS_SENTENCE_GROUPS.find((ids) => ids.includes(correct.id))
+    : undefined;
   const wrongOptions = [];
   const seenDisplays = new Set([displayText(correct)]);
   for (const entry of shuffled(wrongPool, rng)) {
+    // Skip after shuffling to keep the random sequence for later questions.
+    if (ambiguousGroup?.includes(entry.id)) {
+      continue;
+    }
     const display = displayText(entry);
     if (!display || seenDisplays.has(display)) {
       continue;
