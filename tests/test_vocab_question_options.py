@@ -2,6 +2,7 @@
 import random
 import unittest
 from collections import Counter
+from itertools import product
 
 from data_sources import VOCAB_CSV
 from vocab_grouping import Group, VocabEntry, build_groups, build_question, build_questions_for_group
@@ -91,6 +92,26 @@ class VocabQuestionOptionUniquenessTests(unittest.TestCase):
                 self.assertEqual(len(question["options"]), 4)
                 if lang == "ko":
                     self.assertIn(question["prompt"], ("pordo", "hundo"))
+
+    def test_reviewed_synonyms_remain_playable_in_each_language(self):
+        pairs = (("komentarii", "komenti"), ("pland/umo", "plando"), ("proletario", "proleto"))
+        for pair, lang, identical in product(pairs, ("ja", "zh", "ko"), (False, True)):
+            with self.subTest(pair=pair, lang=lang, identical=identical):
+                words = [*pair, "a", "b", "c"]
+                entries = [
+                    VocabEntry(word, pair[0] if identical and word in pair else word, 1, "other", i)
+                    for i, word in enumerate(words)
+                ]
+                group = Group("sample", "other", [], len(entries), entries, target_lang=lang)
+                questions = build_questions_for_group(group, random.Random(1), min_options=4)
+                self.assertCountEqual([q["prompt"] for q in questions], words)
+                for question in questions:
+                    options = question["options"]
+                    prompt = question["prompt"]
+                    self.assertEqual(len({o["japanese"] for o in options}), 4)
+                    self.assertEqual(options[question["answer_index"]]["esperanto"], prompt)
+                    if prompt in pair:
+                        self.assertCountEqual([o["esperanto"] for o in options], [prompt, "a", "b", "c"])
 
     def test_empty_or_ambiguous_group_cannot_force_invalid_options(self):
         entries = [VocabEntry(word, word, 1, "other", i) for i, word in enumerate(["ha", "ha!"])]

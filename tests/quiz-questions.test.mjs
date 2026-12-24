@@ -40,15 +40,18 @@ test("translation collisions cannot produce duplicate visible choices", () => {
 
 test("reviewed phrases stay playable and exclude near-equivalents only in the affected languages", () => {
   const pairs = [
-    [193, 204], [198, 199], [610, 617], [1241, 1268],
+    [193, 204], [198, 199], [610, 617], [1172, 1183], [1241, 1268], [1271, 1280],
     [3000, 3037], [3000, 3043], [3037, 3043],
-    [2645, 2680], [2823, 2835], [3440, 3451], [3754, 3778], [5136, 5138],
-    [799, 815, ["ja"]], [1199, 1209, ["zh"]], [4562, 4584, ["ja"]],
-    [4632, 4644, ["ja", "ko"]], [4838, 4866, ["ja", "ko"]],
+    [2645, 2680], [2823, 2835], [2945, 2974], [3440, 3451], [3754, 3778],
+    [3794, 3806], [5136, 5138],
+    [799, 815, ["ja"]], [1199, 1209, ["zh"]], [3412, 3437, ["zh"]],
+    [4562, 4584, ["ja"]], [4632, 4644, ["ja", "ko"]],
+    [4838, 4866, ["ja", "ko"]], [4964, 4971, ["zh", "ko"]],
   ];
   for (const [a, b, distinctLangs = []] of pairs) {
     const entries = [a, b, 1, 2, 3].map((id, index) => ({ ...pool[index], id }));
-    for (const correct of entries.slice(0, 2)) {
+    // Both variants are still valid distractors for the unrelated third prompt.
+    for (const correct of entries.slice(0, 3)) {
       for (const targetLang of ["ja", "zh", "ko"]) {
         for (const direction of ["eo_to_ja", "ja_to_eo"]) {
           // Preserve candidate order to force the ambiguous choice to the front.
@@ -57,7 +60,8 @@ test("reviewed phrases stay playable and exclude near-equivalents only in the af
           });
           assert.equal(question.options[question.answerIndex].id, correct.id);
           const ids = question.options.map((entry) => entry.id);
-          const expected = distinctLangs.includes(targetLang) ? [1, 2, a, b] : [1, 2, 3, correct.id];
+          const allowBoth = correct.id === 1 || distinctLangs.includes(targetLang);
+          const expected = allowBoth ? [1, 2, a, b] : [1, 2, 3, correct.id];
           assert.deepEqual(ids.sort((x, y) => x - y), expected, `${correct.id} ${targetLang} ${direction}`);
         }
       }
@@ -93,6 +97,9 @@ test("localized headword exclusions protect either answer and preserve the shuff
     ["palto", "surtuto", ["ja", "zh"]],
     ["brili", "lumi", ["ko"]],
     ["kesto", "skatolo", ["ja", "ko"]],
+    ["komentarii", "komenti", ["ja", "zh", "ko"]],
+    ["pland/umo", "plando", ["ja", "zh", "ko"]],
+    ["proletario", "proleto", ["ja", "zh", "ko"]],
     ...["fi", "ha", "he", "ho", "ve"].map(word => [word, word + "!", ["ja", "zh", "ko"]]),
   ];
   for (const [a, b, languages] of pairs) {
