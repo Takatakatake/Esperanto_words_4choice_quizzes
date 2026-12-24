@@ -90,6 +90,8 @@ JSONは `translations.ja` / `translations.zh` / `translations.ko` を含み、�
 
 単語の併出条件は `vocab_grouping.py` の `_AMBIGUOUS_VOCAB_PAIRS` で言語ごとに指定し、配信用データに `excludeWith` として書き出します。品詞を修正した語は `pos` を出題に使い、旧分類の `shufflePos` は対象外の語の並びを維持するために使います。[訳・出題条件・音声の変更一覧](編集ログ/quiz_20261224.md)に掲載しています。
 
+配信版 `2026-12-24-quiz-4` で、単語3組・例文6組の併出条件を追加しました。[単語62語と例文64件の変更一覧](編集ログ/quiz_context_20261224.md)に、変更の理由、旧音声の扱い、表現の幅を残した例をまとめています。
+
 時刻や単位など、表示のままでは意味が欠ける例文は `phrase_readings.py` に表示全文と読みを登録します。音声キーの作成・RHVoiceの合成・照合は同じ読みを使います。表示を変更したら古い登録が残っていないかも確認します。
 
 エスペラントの例文を直したら、変更した文の新しいキーで Spomenka 音声を生成し、`Esperanto例文5000文_収録音声/` と `mobile_app/sentence-audio/` に配置します。旧キーで保存された中断中の問題を再生できるように、差し替えた旧音声は `mobile_app/sentence-audio/legacy/` に1部残します。Drive に新音声を追加してから上記の `--with-drive-manifest` で対応表を更新します。詳しくは[2026年12月23日の変更記録](編集ログ/phrases_20261223.md)を参照してください。

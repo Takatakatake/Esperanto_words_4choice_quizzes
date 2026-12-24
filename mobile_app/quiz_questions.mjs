@@ -8,16 +8,22 @@ const AMBIGUOUS_SENTENCE_GROUPS = [
   { ids: [198, 199] },         // Sanon! / Resaniĝu baldaŭ!
   { ids: [610, 617] },         // povas / povus helpi min
   { ids: [799, 815], languages: ["zh", "ko"] },   // Kiam / Je kioma horo
+  { ids: [1172, 1183] },       // Meeting there
   { ids: [1199, 1209], languages: ["ja", "ko"] }, // Ĉu mi povas / Ĉu ĝenas vin
   { ids: [1241, 1268] },       // Ne tuŝu min! / Forigu viajn manojn de mi!
+  { ids: [1271, 1280] },       // Compliments on appearance
   { ids: [2645, 2680] },       // Twin room / room with two beds
   { ids: [2823, 2835] },       // Another room / change rooms
+  { ids: [2945, 2974] },       // Offering a drink
   { ids: [3000, 3037, 3043] }, // Recommendations and house specials
+  { ids: [3412, 3437], languages: ["ja", "ko"] }, // Clothes that suit someone
   { ids: [3440, 3451] },       // Asking for a larger size
   { ids: [3754, 3778] },       // Asking for a shopping bag
+  { ids: [3794, 3806] },       // Praising a film
   { ids: [4562, 4584], languages: ["zh", "ko"] }, // Feeling ill
   { ids: [4632, 4644], languages: ["zh"] },       // Asking for a prescription
   { ids: [4838, 4866], languages: ["zh"] },       // Can you talk now?
+  { ids: [4964, 4971], languages: ["ja"] },       // Letter closings
   { ids: [5136, 5138] },       // Forte pluvas / Pluvegas
 ];
 
