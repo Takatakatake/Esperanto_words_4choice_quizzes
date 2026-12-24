@@ -2,6 +2,7 @@ import json
 import math
 import random
 import re
+from copy import copy
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Dict, List, Optional, Sequence, Tuple
@@ -182,6 +183,31 @@ NUMERALS = {
 }
 
 
+# (旧グループの抽選に使う品詞, 教材で使う正しい品詞)。
+# 旧品詞を残す理由は、1語の移動でも後続グループの乱数列がずれるため。
+POS_CORRECTIONS = {
+    "ju": ("verb", "bare_adverb"),
+    "plu": ("verb", "bare_adverb"),
+    "ĵus": ("verb", "bare_adverb"),
+    "tro": ("noun", "bare_adverb"),
+    "minus": ("verb", "conjunction"),
+    "plus": ("verb", "conjunction"),
+    "la": ("adjective", "other"),
+    "nu": ("verb", "other"),
+    "bis": ("verb", "other"),
+    "fi": ("verb", "other"),
+    "ha": ("adjective", "other"),
+    "he": ("adverb", "other"),
+    "ve": ("adverb", "other"),
+    "de/teni (sin)": ("other", "verb"),
+}
+
+
+def previous_pos(word: str) -> Optional[str]:
+    correction = POS_CORRECTIONS.get(word.strip().lower())
+    return correction[0] if correction else None
+
+
 def strip_plural_accusative(word: str) -> str:
     base = word
     while base.endswith(("j", "n")):
@@ -201,6 +227,8 @@ def classify_pos(word: str) -> str:
     w = word.strip().lower()
     if not w:
         return "unknown"
+    if w in POS_CORRECTIONS:
+        return POS_CORRECTIONS[w][1]
 
     if w.startswith("-") and w.endswith("-"):
         return "suffix"
@@ -261,6 +289,7 @@ class Group:
     stages: List[str]
     size: int
     entries: List[VocabEntry]
+    target_lang: str = "ja"
 
 
 # -------- 分配のユーティリティ --------
@@ -461,15 +490,38 @@ def split_into_groups(labels: List[str], words: List[VocabEntry], pos: str, rng)
     return groups
 
 
+def _group_pos(entry: VocabEntry) -> str:
+    return "pronoun" if entry.pos == "personal_pronoun" else entry.pos
+
+
+def _move_reclassified_entries(groups: List[Group]) -> None:
+    """抽選後に対象語だけを移し、それ以外の所属・並び・グループIDを維持する。"""
+    moved = []
+    for group in groups:
+        remaining = []
+        for entry in group.entries:
+            if _group_pos(entry) == group.pos:
+                remaining.append(entry)
+            else:
+                moved.append(entry)
+        group.entries = remaining
+
+    # 同じ品詞の中で最も近い難易度の語がある組を選ぶ。同距離なら少人数の組を優先。
+    for entry in moved:
+        candidates = (g for g in groups if g.pos == _group_pos(entry))
+        target = min(candidates, key=lambda g: (
+            min((abs(e.unified_level - entry.unified_level) for e in g.entries), default=math.inf),
+            len(g.entries),
+        ))
+        target.entries.append(entry)
+
+
 def build_groups(
     csv_path: Path,
     seed: int = DEFAULT_SEED,
     audio_key_fn: Optional[Callable[[str], str]] = None,
     translation_column: str = "Japanese_Trans",
 ) -> List[Group]:
-    # personal_pronoun と pronoun は統合して 1 品詞として扱う
-    COMBINED_POS = {"personal_pronoun": "pronoun", "pronoun": "pronoun"}
-
     rng = Mulberry32(seed)
     entries = load_vocab(
         csv_path,
@@ -479,8 +531,13 @@ def build_groups(
 
     groups: List[Group] = []
     by_pos: Dict[str, List[VocabEntry]] = {}
+    # 一部の品詞しかない独自CSVでは、移動元・先に既存の語が揃う場合のみ旧抽選を使う。
+    stable = {_group_pos(e) for e in entries if not previous_pos(e.esperanto)}
     for entry in entries:
-        pos_key = COMBINED_POS.get(entry.pos, entry.pos)
+        pos_key = _group_pos(entry)
+        previous = previous_pos(entry.esperanto)
+        if previous in stable and pos_key in stable:
+            pos_key = previous
         by_pos.setdefault(pos_key, []).append(entry)
 
     for pos, items in by_pos.items():
@@ -490,42 +547,81 @@ def build_groups(
         for labels, words in merged:
             groups.extend(split_into_groups(labels, words, pos, rng))
 
+    _move_reclassified_entries(groups)
+    target_lang = {"Japanese_Trans": "ja", "Chinese_Trans": "zh", "Korean_Trans": "ko"}.get(
+        translation_column, "ja"
+    )
+    for group in groups:
+        group.size = len(group.entries)
+        group.target_lang = target_lang
     return groups
 
 
 # -------- 出題ロジック --------
-def build_question(
-    groups: Sequence[Group],
-    rng: Optional[random.Random] = None,
-    min_options: int = 2,
-    max_options: int = 4,
-) -> Dict:
-    """
-    4択問題を1件生成する。
-    - 正答・誤答ともに同じグループ内から選ぶ
-    - グループの語数が min_options 未満ならスキップ
-    - options 数はグループ語数と max_options の小さい方
-    """
-    rng = rng or random.Random()
-    eligible = [g for g in groups if len(g.entries) >= min_options]
-    if not eligible:
-        raise ValueError("No group has enough entries.")
+# Use headwords rather than CSV positions. Both the mobile data builder and
+# the Python quiz use this list, including when the CSV is reordered.
+_ALL_LANGUAGES = ("ja", "zh", "ko")
+_AMBIGUOUS_VOCAB_PAIRS = (
+    ("kemio", "ĥemio", ("ja",)),  # identical labels already guard zh and ko
+    ("groto", "kaverno", _ALL_LANGUAGES),
+    ("larvo", "raŭpo", ("ko",)),
+    ("palto", "surtuto", ("ja", "zh")),
+    ("brili", "lumi", ("ko",)),
+    ("kesto", "skatolo", ("ja", "ko")),
+    ("fi", "fi!", _ALL_LANGUAGES),
+    ("ha", "ha!", _ALL_LANGUAGES),
+    ("he", "he!", _ALL_LANGUAGES),
+    ("ho", "ho!", _ALL_LANGUAGES),
+    ("ve", "ve!", _ALL_LANGUAGES),
+)
 
-    group = rng.choice(eligible)
-    correct = rng.choice(group.entries)
-    pool = [e for e in group.entries if e is not correct]
-    option_size = min(max_options - 1, len(pool))
-    wrong = rng.sample(pool, option_size)
+
+def vocab_exclusions(word: str) -> Dict[str, List[str]]:
+    """List other valid answers for this headword, by translation language."""
+    result: Dict[str, List[str]] = {}
+    for a, b, languages in _AMBIGUOUS_VOCAB_PAIRS:
+        if word in (a, b):
+            for language in languages:
+                result.setdefault(language, []).append(b if word == a else a)
+    return result
+
+
+def _question_for_entry(
+    group: Group,
+    correct: VocabEntry,
+    rng: random.Random,
+    min_options: int,
+    max_options: int,
+) -> Optional[Dict]:
+    # Keep both displayed columns unique, regardless of the quiz direction.
+    seen_ja = {correct.japanese}
+    seen_eo = {correct.esperanto}
+    pool = []
+    for entry in group.entries:
+        if entry.japanese in seen_ja or entry.esperanto in seen_eo:
+            continue
+        seen_ja.add(entry.japanese)
+        seen_eo.add(entry.esperanto)
+        pool.append(entry)
+
+    excluded = vocab_exclusions(correct.esperanto).get(group.target_lang, ())
+    size = min(max_options - 1, len(pool))
+    wrong = [e for e in rng.sample(pool, size) if e.esperanto not in excluded]
+    if len(wrong) < size:
+        # Draw replacement options without changing the seed sequence for
+        # subsequent questions when the number of choices stays the same.
+        reserve = [e for e in pool if e.esperanto not in excluded and e not in wrong]
+        wrong.extend(copy(rng).sample(reserve, min(size - len(wrong), len(reserve))))
     options = wrong + [correct]
+    if len(options) < min_options:
+        return None
     rng.shuffle(options)
-
-    answer_index = options.index(correct)
     return {
         "group_id": group.id,
         "pos": group.pos,
         "stages": group.stages,
         "prompt": correct.esperanto,
-        "answer_index": answer_index,
+        "answer_index": options.index(correct),
         "options": [
             {
                 "japanese": opt.japanese,
@@ -535,6 +631,30 @@ def build_question(
             for opt in options
         ],
     }
+
+
+def build_question(
+    groups: Sequence[Group],
+    rng: Optional[random.Random] = None,
+    min_options: int = 2,
+    max_options: int = 4,
+) -> Dict:
+    """同じグループで異なる選択肢を min_options 個以上用意できる問題を1問返す。"""
+    rng = rng or random.Random()
+    eligible = [g for g in groups if len(g.entries) >= min_options]
+    if not eligible:
+        raise ValueError("No group has enough entries.")
+    while eligible:
+        group = rng.choice(eligible)
+        candidates = list(group.entries)
+        while candidates:
+            correct = rng.choice(candidates)
+            question = _question_for_entry(group, correct, rng, min_options, max_options)
+            if question is not None:
+                return question
+            candidates.remove(correct)
+        eligible.remove(group)
+    raise ValueError("No group has enough distinct options.")
 
 
 # -------- CLI 便利コマンド --------
@@ -601,44 +721,9 @@ def build_questions_for_group(
     entries = list(group.entries)
     rng.shuffle(entries)
     for correct in entries:
-        # 誤答候補を表示テキスト(日本語・エスペラント)で一意化し、同一表示の選択肢が
-        # 4択に並ばないようにする（例文版 build_questions・モバイル quiz_core.mjs と同方針、
-        # README「対象言語で同一表示の選択肢を避ける」に整合）。
-        # 各グループの表示が全て一意な現データでは何も除外されず、pool は従来と同一順序・
-        # 同一要素になり誤答抽選も結果も完全に不変（173,400問でバイト一致を実測）。
-        seen_ja = {correct.japanese}
-        seen_eo = {correct.esperanto}
-        pool = []
-        for entry in group.entries:
-            if entry is correct:
-                continue
-            if entry.japanese in seen_ja or entry.esperanto in seen_eo:
-                continue
-            seen_ja.add(entry.japanese)
-            seen_eo.add(entry.esperanto)
-            pool.append(entry)
-        option_size = min(max_options - 1, len(pool))
-        wrong = rng.sample(pool, option_size)
-        options = wrong + [correct]
-        rng.shuffle(options)
-        answer_index = options.index(correct)
-        questions.append(
-            {
-                "group_id": group.id,
-                "pos": group.pos,
-                "stages": group.stages,
-                "prompt": correct.esperanto,
-                "answer_index": answer_index,
-                "options": [
-                    {
-                        "japanese": opt.japanese,
-                        "esperanto": opt.esperanto,
-                        "audio_key": opt.audio_key,
-                    }
-                    for opt in options
-                ],
-            }
-        )
+        question = _question_for_entry(group, correct, rng, min_options, max_options)
+        if question is not None:
+            questions.append(question)
     return questions
 
 

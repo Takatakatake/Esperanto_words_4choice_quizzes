@@ -6,9 +6,11 @@
 
 各期待値は実装の現出力を実機確認済み（言語的にも妥当）。
 """
+import tempfile
 import unittest
+from pathlib import Path
 
-from vocab_grouping import classify_pos
+from vocab_grouping import build_groups, classify_pos
 
 
 class ClassifyPosRegressionTests(unittest.TestCase):
@@ -71,6 +73,33 @@ class ClassifyPosRegressionTests(unittest.TestCase):
         for word, expected in self.MORPHOLOGY.items():
             with self.subTest(word=word):
                 self.assertEqual(classify_pos(word), expected)
+
+    def test_function_words_and_reflexive_verb_override_suffixes(self):
+        for expected, words in {
+            "bare_adverb": ["ju", "plu", "ĵus", "tro"],
+            "conjunction": ["minus", "plus"],
+            "other": ["la", "nu", "bis", "fi", "ha", "he", "ve"],
+            "verb": ["de/teni (sin)"],
+        }.items():
+            for word in words:
+                with self.subTest(word=word):
+                    self.assertEqual(classify_pos(word), expected)
+                    self.assertEqual(classify_pos(f" {word.upper()} "), expected)
+
+    def test_subset_csv_without_prior_or_destination_groups(self):
+        with tempfile.TemporaryDirectory() as folder:
+            csv_path = Path(folder) / "vocab.csv"
+            csv_path.write_text(
+                "Esperanto,Unified_Level,Japanese_Trans\n"
+                "la,1,定冠詞\nplu,2,さらに\nĵus,2,たった今\niri,3,行く\n",
+                encoding="utf-8",
+            )
+            groups = build_groups(csv_path)
+        self.assertEqual(
+            {g.pos: {e.esperanto for e in g.entries} for g in groups},
+            {"other": {"la"}, "bare_adverb": {"plu", "ĵus"}, "verb": {"iri"}},
+        )
+        self.assertTrue(all(g.size == len(g.entries) for g in groups))
 
 
 if __name__ == "__main__":

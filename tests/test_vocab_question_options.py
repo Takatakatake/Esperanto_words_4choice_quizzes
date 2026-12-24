@@ -1,26 +1,10 @@
-"""4択クイズの不変条件: 同一グループ内の選択肢表示は一意であること。
-
-PC版 (`vocab_grouping.build_questions_for_group`) は誤答候補をエントリ単位で
-サンプリングし、表示テキストの重複排除をしない。したがって、もし同一グループ
-（同一 POS × 同一レベル帯）に同じ訳語を持つ語が同居すると、`eo_to_ja` 出題で
-「見た目が同一の選択肢」が複数並び、4択の答えが一意に定まらなくなる。
-
-現行 CSV では同居が発生しないため実害はない（2026-06-07 実測: 全20,230質問で0件）。
-本テストはその不変条件をデータ品質カナリアとして固定し、将来の語彙追加や分類器
-変更で曖昧な4択が混入したら即座に検知できるようにする。
-
-加えて 2026-06-07、`build_questions_for_group` 自体が誤答候補を表示テキスト(日本語・
-エスペラント)で重複排除するようにした（例文版・モバイル JS 版と同方針、README の
-「対象言語で同一表示の選択肢を避ける」に整合）。現データでは何も除外されず挙動は
-バイト不変（173,400問で実証）。`test_builder_dedups_*` がその予防動作を合成データで
-検証する。＝「検知（データ品質カナリア）」＋「予防（ビルダー）」の二重防御。
-"""
+"""各言語で同一表示や別の有効な答えを誤答にしないことを確認する。"""
 import random
 import unittest
 from collections import Counter
 
 from data_sources import VOCAB_CSV
-from vocab_grouping import Group, VocabEntry, build_groups, build_questions_for_group
+from vocab_grouping import Group, VocabEntry, build_groups, build_question, build_questions_for_group
 
 # 端点 + パリティテストと同じ代表シード。全8192シードは網羅できないためカナリア。
 SEEDS = (1, 17, 8192)
@@ -73,6 +57,47 @@ class VocabQuestionOptionUniquenessTests(unittest.TestCase):
                         msg=f"seed={seed} で {field} の表示重複: {labels}",
                     )
         self.assertTrue(generated, "合成グループから質問が生成されなかった（検証が空振り）")
+
+    def test_localized_exclusions_in_both_builders(self):
+        for column, lang in (("Japanese_Trans", "ja"), ("Chinese_Trans", "zh"), ("Korean_Trans", "ko")):
+            groups = build_groups(VOCAB_CSV, seed=7, translation_column=column)
+            group = next(g for g in groups if any(e.esperanto == "raŭpo" for e in g.entries))
+            self.assertEqual(group.target_lang, lang)
+            available = {e.esperanto for e in group.entries}
+            self.assertIn("larvo", available)
+            questions = build_questions_for_group(group, rng=random.Random(42))
+            self.assertEqual({q["prompt"] for q in questions}, available)
+            for question in questions:
+                self.assertEqual(len(question["options"]), 4)
+                if lang == "ko" and question["prompt"] in ("larvo", "raŭpo"):
+                    words = {o["esperanto"] for o in question["options"]}
+                    self.assertEqual(words & {"larvo", "raŭpo"}, {question["prompt"]})
+
+        # The same pair in a four-entry pool is playable together only in
+        # languages where the translations disambiguate the two words.
+        entries = [
+            VocabEntry(word, label, 1, "noun", i)
+            for i, (word, label) in enumerate([
+                ("larvo", "a"), ("raŭpo", "b"), ("pordo", "c"), ("hundo", "d"),
+            ])
+        ]
+        for lang, expected in (("ja", 4), ("zh", 4), ("ko", 2)):
+            group = Group("sample", "noun", [], 4, entries, target_lang=lang)
+            rng = random.Random(1)
+            questions = build_questions_for_group(group, rng, min_options=4)
+            self.assertEqual(len(questions), expected)
+            for _ in range(10):
+                question = build_question([group], rng, min_options=4)
+                self.assertEqual(len(question["options"]), 4)
+                if lang == "ko":
+                    self.assertIn(question["prompt"], ("pordo", "hundo"))
+
+    def test_empty_or_ambiguous_group_cannot_force_invalid_options(self):
+        entries = [VocabEntry(word, word, 1, "other", i) for i, word in enumerate(["ha", "ha!"])]
+        group = Group("sample", "other", [], 2, entries)
+        self.assertEqual(build_questions_for_group(group, random.Random(1)), [])
+        with self.assertRaisesRegex(ValueError, "distinct options"):
+            build_question([group], random.Random(1))
 
 
 if __name__ == "__main__":

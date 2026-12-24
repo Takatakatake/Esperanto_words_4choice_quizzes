@@ -17,6 +17,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 import vocab_grouping as vg  # noqa: E402
+from phrase_readings import phrase_reading  # noqa: E402
 from data_sources import PHRASE_ID_OFFSET  # noqa: E402
 
 
@@ -115,7 +116,7 @@ def parse_args() -> argparse.Namespace:
 
 
 def phrase_audio_key(phrase_id: int, phrase: str) -> str:
-    return f"{phrase_id - PHRASE_ID_OFFSET:04d}_{vg._default_audio_key(phrase)}"
+    return f"{phrase_id - PHRASE_ID_OFFSET:04d}_{vg._default_audio_key(phrase_reading(phrase))}"
 
 
 def load_rows(csv_path: Path) -> list[dict[str, str]]:
@@ -452,7 +453,7 @@ def main() -> int:
             else:
                 try:
                     synthesize_rhvoice(
-                        item.phrase,
+                        phrase_reading(item.phrase),
                         out_wav,
                         voice=args.voice,
                         sample_rate=args.sample_rate,
