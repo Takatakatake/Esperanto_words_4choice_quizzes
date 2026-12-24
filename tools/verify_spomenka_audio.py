@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from vocab_grouping import _default_audio_key  # noqa: E402
+from phrase_readings import phrase_reading  # noqa: E402
 from data_sources import PHRASE_ID_OFFSET  # noqa: E402
 
 PHRASE_CSV = ROOT / "phrases_eo_en_ja_zh_ko_ru_fulfilled_260505.csv"
@@ -44,7 +45,7 @@ def read_csv(path: Path) -> list[dict[str, str]]:
 
 
 def phrase_audio_key(phrase_id: int, phrase: str) -> str:
-    return f"{phrase_id - PHRASE_ID_OFFSET:04d}_{_default_audio_key(phrase)}"
+    return f"{phrase_id - PHRASE_ID_OFFSET:04d}_{_default_audio_key(phrase_reading(phrase))}"
 
 
 def phrase_items() -> list[AudioItem]:
@@ -58,7 +59,7 @@ def phrase_items() -> list[AudioItem]:
                 kind="phrase",
                 item_id=str(phrase_id),
                 key=key,
-                text=phrase,
+                text=phrase_reading(phrase),
                 root_audio=PHRASE_AUDIO_DIR / f"{key}.wav",
                 mobile_audio=MOBILE_PHRASE_AUDIO_DIR / f"{key}.wav",
             )

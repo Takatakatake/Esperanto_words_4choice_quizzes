@@ -13,7 +13,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from vocab_grouping import _default_audio_key, classify_pos  # noqa: E402
+from vocab_grouping import _default_audio_key, classify_pos, previous_pos, vocab_exclusions  # noqa: E402
+from phrase_readings import phrase_reading  # noqa: E402
 from data_sources import PHRASE_ID_OFFSET  # noqa: E402
 
 
@@ -67,7 +68,7 @@ def _write_json(path: Path, payload: object) -> None:
 
 
 def _phrase_audio_key(phrase_id: int, phrase: str) -> str:
-    return f"{phrase_id - PHRASE_ID_OFFSET:04d}_{_default_audio_key(phrase)}"
+    return f"{phrase_id - PHRASE_ID_OFFSET:04d}_{_default_audio_key(phrase_reading(phrase))}"
 
 
 def build_vocab_payload() -> dict[str, object]:
@@ -88,6 +89,8 @@ def build_vocab_payload() -> dict[str, object]:
         if not esperanto or not japanese or level is None:
             continue
         audio_key = _default_audio_key(esperanto)
+        shuffle_pos = previous_pos(esperanto)
+        exclude_with = vocab_exclusions(esperanto)
         entries.append(
             {
                 "id": index,
@@ -96,6 +99,8 @@ def build_vocab_payload() -> dict[str, object]:
                 "translations": translations,
                 "level": level,
                 "pos": classify_pos(esperanto),
+                **({"shufflePos": shuffle_pos} if shuffle_pos else {}),
+                **({"excludeWith": exclude_with} if exclude_with else {}),
                 "audioKey": audio_key,
                 "hasAudio": (VOCAB_AUDIO_DIR / f"{audio_key}.wav").exists(),
             }

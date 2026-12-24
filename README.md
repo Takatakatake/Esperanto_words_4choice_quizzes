@@ -56,7 +56,7 @@ streamlit run app.py
 
 ## 音声と静的PWA
 
-音声の新規生成・再生成には **RHVoice / Esperanto（eo）/ spomenka** を使います。`RHVoice-test -p spomenka -R 24000` で生成し、同じ本文からの再生成一致と、元データ用・モバイル用WAVの一致を確認します。エスペラント本文を変えた場合は、対応する音声キー・JSON・Drive対応表も更新します。
+音声の新規生成・再生成には **RHVoice / Esperanto（eo）/ spomenka** を使います。`RHVoice-test -p spomenka -R 24000` で生成し、同じ読み上げ原稿からの再生成一致と、元データ用・モバイル用WAVの一致を確認します。エスペラント本文を変えた場合は、対応する音声キー・JSON・Drive対応表も更新します。
 
 音声は `mobile_app/audio/` と `mobile_app/sentence-audio/` から同一オリジンで配信し、Google Drive manifestをフォールバックに使います。通常、追加の音声Secretsは不要です。問題文の自動再生はユーザーの操作後に限り、エスペラントの問題文・選択肢・復習の正解を再生します。診断画面で単語・例文の音声を試せます。
 
@@ -87,6 +87,10 @@ npm run version:mobile -- 2026-09-06-unified-learning
 JSONは `translations.ja` / `translations.zh` / `translations.ko` を含み、対象言語で同じ表示になる誤答選択肢を避けます。音声キャッシュは上限を設け、古いものから整理します。
 
 例文のうち、意味が近く複数の正解が成立しうる組は `mobile_app/quiz_questions.mjs` の `AMBIGUOUS_SENTENCE_GROUPS` に PhraseID で指定します。同じ組の他の文は両方向の誤答候補から外し、それぞれ正解として出題します。`languages` を指定するとその言語に限定され、省略すると日中韓の全言語に適用されます。対象の例は[2026年12月24日の変更記録](編集ログ/phrases_20261224.md)にあります。
+
+単語の併出条件は `vocab_grouping.py` の `_AMBIGUOUS_VOCAB_PAIRS` で言語ごとに指定し、配信用データに `excludeWith` として書き出します。品詞を修正した語は `pos` を出題に使い、旧分類の `shufflePos` は対象外の語の並びを維持するために使います。[訳・出題条件・音声の変更一覧](編集ログ/quiz_20261224.md)に掲載しています。
+
+時刻や単位など、表示のままでは意味が欠ける例文は `phrase_readings.py` に表示全文と読みを登録します。音声キーの作成・RHVoiceの合成・照合は同じ読みを使います。表示を変更したら古い登録が残っていないかも確認します。
 
 エスペラントの例文を直したら、変更した文の新しいキーで Spomenka 音声を生成し、`Esperanto例文5000文_収録音声/` と `mobile_app/sentence-audio/` に配置します。旧キーで保存された中断中の問題を再生できるように、差し替えた旧音声は `mobile_app/sentence-audio/legacy/` に1部残します。Drive に新音声を追加してから上記の `--with-drive-manifest` で対応表を更新します。詳しくは[2026年12月23日の変更記録](編集ログ/phrases_20261223.md)を参照してください。
 

@@ -10,6 +10,9 @@ import sys
 import tempfile
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from phrase_readings import phrase_reading  # noqa: E402
+
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
@@ -117,7 +120,7 @@ async def main() -> int:
             with tempfile.TemporaryDirectory(prefix="phrase-audio-") as tmpdir:
                 tmpdir_path = Path(tmpdir)
                 tmp_mp3 = tmpdir_path / f"{key}.mp3"
-                await synthesize_mp3(phrase, args.voice, tmp_mp3)
+                await synthesize_mp3(phrase_reading(phrase), args.voice, tmp_mp3)
                 convert_to_wav(tmp_mp3, out_wav)
             results.append(
                 {

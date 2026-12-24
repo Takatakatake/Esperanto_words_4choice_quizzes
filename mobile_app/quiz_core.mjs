@@ -54,13 +54,17 @@ export function getStageFactor(stages) {
 export function buildVocabGroups(entries, seed) {
   const rng = mulberry32(clampInteger(seed, 1, 8192, 1));
   const byPos = new Map();
+  // Keep the old shuffle sequence for saved group IDs. A partial dataset may
+  // lack one of the two categories, in which case use its current POS directly.
+  const stable = new Set(entries.filter(e => !e.shufflePos).map(e => e.pos));
   entries.forEach((entry) => {
     const pos = entry.pos === "personal_pronoun" ? "pronoun" : entry.pos;
     const normalized = { ...entry, pos };
-    if (!byPos.has(pos)) {
-      byPos.set(pos, []);
+    const bucket = stable.has(entry.shufflePos) && stable.has(pos) ? entry.shufflePos : pos;
+    if (!byPos.has(bucket)) {
+      byPos.set(bucket, []);
     }
-    byPos.get(pos).push(normalized);
+    byPos.get(bucket).push(normalized);
   });
 
   const groups = [];
@@ -71,7 +75,36 @@ export function buildVocabGroups(entries, seed) {
       groups.push(...splitIntoGroups(labels, words, pos, rng));
     });
   });
+  moveReclassifiedEntries(groups);
   return groups;
+}
+
+
+function moveReclassifiedEntries(groups) {
+  const moved = [];
+  for (const group of groups) {
+    const remaining = [];
+    for (const entry of group.entries) {
+      if (entry.pos === group.pos) remaining.push(entry);
+      else moved.push(entry);
+    }
+    group.entries = remaining;
+  }
+  for (const entry of moved) {
+    // As in vocab_grouping.py, prefer the nearest level, then the smaller group.
+    let target;
+    let closest = Infinity;
+    for (const group of groups) {
+      if (group.pos !== entry.pos) continue;
+      const distance = Math.min(...group.entries.map(e => Math.abs(e.level - entry.level)));
+      if (!target || distance < closest ||
+          (distance === closest && group.entries.length < target.entries.length)) {
+        target = group;
+        closest = distance;
+      }
+    }
+    target.entries.push(entry);
+  }
 }
 
 

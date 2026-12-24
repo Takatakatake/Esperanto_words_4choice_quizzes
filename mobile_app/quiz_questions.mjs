@@ -10,7 +10,15 @@ const AMBIGUOUS_SENTENCE_GROUPS = [
   { ids: [799, 815], languages: ["zh", "ko"] },   // Kiam / Je kioma horo
   { ids: [1199, 1209], languages: ["ja", "ko"] }, // Ĉu mi povas / Ĉu ĝenas vin
   { ids: [1241, 1268] },       // Ne tuŝu min! / Forigu viajn manojn de mi!
+  { ids: [2645, 2680] },       // Twin room / room with two beds
+  { ids: [2823, 2835] },       // Another room / change rooms
   { ids: [3000, 3037, 3043] }, // Recommendations and house specials
+  { ids: [3440, 3451] },       // Asking for a larger size
+  { ids: [3754, 3778] },       // Asking for a shopping bag
+  { ids: [4562, 4584], languages: ["zh", "ko"] }, // Feeling ill
+  { ids: [4632, 4644], languages: ["zh"] },       // Asking for a prescription
+  { ids: [4838, 4866], languages: ["zh"] },       // Can you talk now?
+  { ids: [5136, 5138] },       // Forte pluvas / Pluvegas
 ];
 
 function isRecord(value) {
@@ -49,11 +57,13 @@ export function buildLocalizedQuestion({
       ids.includes(correct.id) && (!languages || languages.includes(targetLang))
     ))
     : undefined;
+  // Vocab rules are keyed by headword and exported by build_mobile_data.py.
+  const excludedWords = mode === "vocab" ? correct.excludeWith?.[targetLang] : undefined;
   const wrongOptions = [];
   const seenDisplays = new Set([displayText(correct)]);
   for (const entry of shuffled(wrongPool, rng)) {
     // Skip after shuffling to keep the random sequence for later questions.
-    if (ambiguousGroup?.ids.includes(entry.id)) {
+    if (ambiguousGroup?.ids.includes(entry.id) || excludedWords?.includes(entry.eo)) {
       continue;
     }
     const display = displayText(entry);

@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 import { buildLocalizedQuestion, targetTextForLanguage } from "../mobile_app/quiz_questions.mjs";
 
@@ -41,9 +42,11 @@ test("reviewed phrases stay playable and exclude near-equivalents only in the af
   const pairs = [
     [193, 204], [198, 199], [610, 617], [1241, 1268],
     [3000, 3037], [3000, 3043], [3037, 3043],
-    [799, 815, "ja"], [1199, 1209, "zh"],
+    [2645, 2680], [2823, 2835], [3440, 3451], [3754, 3778], [5136, 5138],
+    [799, 815, ["ja"]], [1199, 1209, ["zh"]], [4562, 4584, ["ja"]],
+    [4632, 4644, ["ja", "ko"]], [4838, 4866, ["ja", "ko"]],
   ];
-  for (const [a, b, distinctLang] of pairs) {
+  for (const [a, b, distinctLangs = []] of pairs) {
     const entries = [a, b, 1, 2, 3].map((id, index) => ({ ...pool[index], id }));
     for (const correct of entries.slice(0, 2)) {
       for (const targetLang of ["ja", "zh", "ko"]) {
@@ -54,7 +57,7 @@ test("reviewed phrases stay playable and exclude near-equivalents only in the af
           });
           assert.equal(question.options[question.answerIndex].id, correct.id);
           const ids = question.options.map((entry) => entry.id);
-          const expected = targetLang === distinctLang ? [1, 2, a, b] : [1, 2, 3, correct.id];
+          const expected = distinctLangs.includes(targetLang) ? [1, 2, a, b] : [1, 2, 3, correct.id];
           assert.deepEqual(ids.sort((x, y) => x - y), expected, `${correct.id} ${targetLang} ${direction}`);
         }
       }
@@ -78,4 +81,58 @@ test("missing localized translations retain the existing Japanese fallback", () 
     ja: "旧訳", translations: { ja: "現在の訳", zh: "" },
   }, "zh"), "現在の訳");
   assert.equal(targetTextForLanguage(null, "ja"), "");
+});
+
+test("localized headword exclusions protect either answer and preserve the shuffle sequence", () => {
+  const { entries } = JSON.parse(readFileSync(new URL("../mobile_app/data/vocab.json", import.meta.url)));
+  const vocab = new Map(entries.map(entry => [entry.eo, entry]));
+  const pairs = [
+    ["kemio", "ĥemio", ["ja", "zh", "ko"]], // zh and ko have identical labels
+    ["groto", "kaverno", ["ja", "zh", "ko"]],
+    ["larvo", "raŭpo", ["ko"]],
+    ["palto", "surtuto", ["ja", "zh"]],
+    ["brili", "lumi", ["ko"]],
+    ["kesto", "skatolo", ["ja", "ko"]],
+    ...["fi", "ha", "he", "ho", "ve"].map(word => [word, word + "!", ["ja", "zh", "ko"]]),
+  ];
+  for (const [a, b, languages] of pairs) {
+    for (const [word, other] of [[a, b], [b, a]]) {
+      const correct = vocab.get(word);
+      const alternative = vocab.get(other);
+      for (const targetLang of ["ja", "zh", "ko"]) {
+        for (const direction of ["eo_to_ja", "ja_to_eo"]) {
+          let calls = 0;
+          const question = buildLocalizedQuestion({
+            mode: "vocab", correct, targetLang, direction,
+            pool: [correct, alternative, ...pool.slice(0, 3)],
+            rng: () => { calls += 1; return 0.99; },
+          });
+          const label = [word, targetLang, direction].join(" ");
+          assert.equal(question.options.length, 4, label);
+          assert.equal(question.options[question.answerIndex].eo, word, label);
+          assert.equal(question.options.some(opt => opt.eo === other), !languages.includes(targetLang), label);
+          // Exact duplicates are filtered before shuffling as in previous versions.
+          const same = correct.translations[targetLang] === alternative.translations[targetLang];
+          assert.equal(calls, same ? 5 : 6, label);
+        }
+      }
+    }
+  }
+});
+
+test("the four Thanks level 4 phrases remain available in every language", () => {
+  const { entries } = JSON.parse(readFileSync(new URL("../mobile_app/data/sentences.json", import.meta.url)));
+  const group = entries.filter(e => e.subtopic === "Thanks" && e.level === 4);
+  assert.deepEqual(group.map(e => e.id), [233, 235, 236, 237]);
+  for (const targetLang of ["ja", "zh", "ko"]) {
+    for (const direction of ["eo_to_ja", "ja_to_eo"]) {
+      for (const correct of group) {
+        const question = buildLocalizedQuestion({
+          mode: "sentence", correct, targetLang, direction, pool: group, rng: () => 0.1,
+        });
+        assert.equal(question.options.length, 4);
+        assert.equal(question.options[question.answerIndex].id, correct.id);
+      }
+    }
+  }
 });
