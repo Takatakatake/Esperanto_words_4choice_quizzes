@@ -41,12 +41,14 @@ test("translation collisions cannot produce duplicate visible choices", () => {
 test("reviewed phrases stay playable and exclude near-equivalents only in the affected languages", () => {
   const pairs = [
     [193, 204], [198, 199], [610, 617], [1172, 1183], [1241, 1268], [1271, 1280],
-    [1578, 1587], [3000, 3037], [3000, 3043], [3037, 3043],
-    [2645, 2680], [2823, 2835], [2945, 2974], [3440, 3451], [3754, 3778],
-    [3794, 3806], [5136, 5138],
-    [799, 815, ["ja"]], [1199, 1209, ["zh"]], [3412, 3437, ["zh"]],
+    [1578, 1587], [1579, 1581], [1579, 1593], [1581, 1593],
+    [2645, 2680], [2823, 2835], [2945, 2974], [3000, 3037], [3000, 3043], [3037, 3043],
+    [3440, 3451], [3754, 3778], [3794, 3806], [3900, 3908], [5136, 5138],
+    [263, 278, ["ja", "ko"]], [799, 815, ["ja"]], [1157, 1162, ["ja"]],
+    [1199, 1209, ["zh"]], [2638, 2653, ["ko"]], [3379, 3383, ["ja", "ko"]], [3412, 3437, ["zh"]],
     [4562, 4584, ["ja"]], [4632, 4644, ["ja", "ko"]],
     [4838, 4866, ["ja", "ko"]], [4964, 4971, ["zh", "ko"]],
+    [4999, 5018, ["ja", "ko"]], [4999, 5024, ["ja", "ko"]], [5018, 5024, ["ja", "ko"]],
   ];
   for (const [a, b, distinctLangs = []] of pairs) {
     const entries = [a, b, 1, 2, 3].map((id, index) => ({ ...pool[index], id }));
@@ -127,18 +129,24 @@ test("localized headword exclusions protect either answer and preserve the shuff
   }
 });
 
-test("the four Thanks level 4 phrases remain available in every language", () => {
+test("four-phrase levels remain playable in every language and direction", () => {
   const { entries } = JSON.parse(readFileSync(new URL("../mobile_app/data/sentences.json", import.meta.url)));
-  const group = entries.filter(e => e.subtopic === "Thanks" && e.level === 4);
-  assert.deepEqual(group.map(e => e.id), [233, 235, 236, 237]);
-  for (const targetLang of ["ja", "zh", "ko"]) {
-    for (const direction of ["eo_to_ja", "ja_to_eo"]) {
-      for (const correct of group) {
-        const question = buildLocalizedQuestion({
-          mode: "sentence", correct, targetLang, direction, pool: group, rng: () => 0.1,
-        });
-        assert.equal(question.options.length, 4);
-        assert.equal(question.options[question.answerIndex].id, correct.id);
+  for (const [subtopic, level, ids] of [
+    ["Thanks", 4, [233, 235, 236, 237]],
+    // Certe and Bone! need distinct translations, not mutual exclusion.
+    ["Accepting  & Declining", 1, [1157, 1158, 1159, 1161]],
+  ]) {
+    const group = entries.filter(e => e.subtopic === subtopic && e.level === level);
+    assert.deepEqual(group.map(e => e.id), ids);
+    for (const targetLang of ["ja", "zh", "ko"]) {
+      for (const direction of ["eo_to_ja", "ja_to_eo"]) {
+        for (const correct of group) {
+          const question = buildLocalizedQuestion({
+            mode: "sentence", correct, targetLang, direction, pool: group, rng: () => 0.1,
+          });
+          assert.deepEqual(question?.options.map(e => e.id).sort((a, b) => a - b), ids);
+          assert.equal(question.options[question.answerIndex].id, correct.id);
+        }
       }
     }
   }
