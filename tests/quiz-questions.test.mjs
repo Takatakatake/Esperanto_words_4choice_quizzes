@@ -41,7 +41,7 @@ test("translation collisions cannot produce duplicate visible choices", () => {
 test("reviewed phrases stay playable and exclude near-equivalents only in the affected languages", () => {
   const pairs = [
     [193, 204], [198, 199], [610, 617], [1172, 1183], [1241, 1268], [1271, 1280],
-    [3000, 3037], [3000, 3043], [3037, 3043],
+    [1578, 1587], [3000, 3037], [3000, 3043], [3037, 3043],
     [2645, 2680], [2823, 2835], [2945, 2974], [3440, 3451], [3754, 3778],
     [3794, 3806], [5136, 5138],
     [799, 815, ["ja"]], [1199, 1209, ["zh"]], [3412, 3437, ["zh"]],
