@@ -131,6 +131,7 @@ async function checkLongHistoryScrolling(page, { nested = false } = {}) {
   await page.reload({ waitUntil: "domcontentloaded" });
   await expectLocalFixture(host);
   await expect(app.locator("#startButton")).toBeEnabled({ timeout: 15000 });
+  await expect(app.locator("#setupView")).toHaveClass(/is-active/, { timeout: 15000 });
   expect(await app.locator("body").evaluate(() => JSON.parse(localStorage.getItem("esperanto-choice-mobile:history:v2"))?.length)).toBe(12);
   // Match deployed Streamlit's iframe constraint even if a local version defaults differently.
   await iframe.evaluate((element) => element.setAttribute("scrolling", "no"));
@@ -616,6 +617,7 @@ test("saved results survive receipt storage failure and reload without another s
   await expectLocalFixture(page);
   const app = page.frameLocator("iframe[title*='esperanto_mobile_pwa']");
   await expect(app.locator("#startButton")).toBeEnabled({ timeout: 15000 });
+  await expect(app.locator("#setupView")).toHaveClass(/is-active/, { timeout: 15000 });
   await app.locator("#userName").fill(`receipt-failure-${Date.now()}-${testInfo.workerIndex}`);
   await app.locator("#spartanMode").uncheck();
   await app.locator("#audioMode").selectOption("off");
