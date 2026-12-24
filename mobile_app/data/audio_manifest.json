@@ -1,6 +1,6 @@
 {
   "downloadBaseUrl": "https://drive.google.com/uc?export=download&id=",
-  "generatedAt": "2026-12-24T14:31:20.393420+00:00",
+  "generatedAt": "2026-12-24T22:47:20.303870+00:00",
   "provider": "google_drive",
   "schema": 1,
   "sentence": {
@@ -2105,7 +2105,7 @@
     "2099_cxu_vi_havas_vojmapon": "1L1BwufKfyR9oX1vvcICl_F-NKn6r1Bno",
     "2100_cxu_cxi_tie_estas_loko_por_halti": "1jqqzdoaRIi1-fnBSDNmocVQMvU6IzFf4",
     "2101_la_trafiko_estis_terura_hodiaux": "1uphGJ-gAsKJkTKsvUFFkSbOCSifiLl2P",
-    "2102_cxu_vi_trapasis_vian_stiradan_ekzamenon": "1loXh0Sr6WAXcDPk9--Vbpr4gxzxc44Xk",
+    "2102_cxu_vi_sukcese_trapasis_vian_stiradan_ekzamenon": "1eJNEyeLtBBtgZ_8mky3lxrUvwBMb3_8Y",
     "2103_cxu_vi_konas_cxi_tiujn_vojsignojn": "1eJiPjGAzhkNbCUXwLgi63__iaU2iuQ4v",
     "2104_cxi_tiu_estas_unudirekta_strato": "10DRuvZaYIk9PcZJ4XH1DBbYC9EbHui-H",
     "2105_cxi_tiu_strato_estas_nur_por_piedirantoj": "1AUnXKOI5wzu0nTMyTaMmgGfg4lXuQ751",
@@ -3758,7 +3758,7 @@
     "3752_kiom_kostas_la_eniro": "1yWNzR-U3m_0DuE-nGcq-oNePUuKAgUjr",
     "3753_la_eniro_estas_senpaga": "19Vo9p6rOMA7GuQr8EDhIDMxFPhQs6ypU",
     "3754_cxu_ni_povas_cxirkauxrigardi": "19eOAv98FhbpKmA6X9kE86mx2vYbLmLb3",
-    "3755_kies_laboro_estas_cxi_tio": "1uppx3L-k287efQtvkiffvYfuf7RVkeLt",
+    "3755_kies_verko_estas_cxi_tio": "1G7qaWM7WWiqFH2vLzanqj0v4TzIM9617",
     "3756_cxu_cxi_tio_estas_originalo": "1mgfeH7fCnyZJstzG_g-arJa6I4faq88Z",
     "3757_cxu_vi_sxatas_modernan_arton": "1A51_jNmkbGEfiH0ZAdSC8ZjMX62PKt0e",
     "3758_cxu_cxi_tie_estas_historia_muzeo": "108X354v6k9hJRps2HuOiosOK6ZtDAMi5",
@@ -5007,7 +5007,7 @@
   },
   "sources": {
     "sentence": {
-      "driveFileCount": 5066,
+      "driveFileCount": 5068,
       "extraDriveKeys": [
         "0251_mi_lernas_la_urduon",
         "0475_bonvolu_teni_la_pordon_malfermitan_por_mi",
@@ -5029,6 +5029,7 @@
         "1678_cxirkaux_la_angulo",
         "1988_la_loka_tempo_estas_21_34",
         "2013_pordegoj_1_32",
+        "2102_cxu_vi_trapasis_vian_stiradan_ekzamenon",
         "2106_mi_malofte_kondukas_pli_rapide_ol_100_km_h",
         "2121_kiom_da_tempo_dauxras_per_auxto",
         "2199_bonvolu_sendi_iun_por_gxi",
@@ -5055,6 +5056,7 @@
         "3517_kiujn_markojn_vi_havas_kun_filtriloj",
         "3549_cxu_vi_havas_lekantojn",
         "3713_mi_sxatus_preni_teatran_binoklon",
+        "3755_kies_laboro_estas_cxi_tio",
         "3830_kia_estas_la_profundo_cxi_tie",
         "3862_ni_ludu_duope",
         "3917_kiom_malproksimen_vi_batis_la_pilkon_per_tiu_bato",

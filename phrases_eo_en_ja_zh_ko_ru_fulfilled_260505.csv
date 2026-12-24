@@ -10,7 +10,7 @@
 164,2,Beginner 2,Basic Sentences,Saying Hello & Goodbye,Bonan nokton,Good night.,おやすみなさい。,晚安。,안녕히 주무세요.,Спокойной ночи.
 165,3,Intermediate 1,Basic Sentences,Saying Hello & Goodbye,Ĝis revido!,Goodbye!,さようなら！,再见！,안녕히 가세요!,До свидания!
 166,3,Intermediate 1,Basic Sentences,Saying Hello & Goodbye,Ĝis morgaŭ!,See you tomorrow!,また明日！,明天见！,내일 봐요!,До завтра!
-167,3,Intermediate 1,Basic Sentences,Saying Hello & Goodbye,"Bone, dankon, kaj vi?","Fine, thanks, and you?",はい、元気です。あなたはいかがですか？,我很好，谢谢，你呢？,"네, 잘 지내요. 당신은요?","Спасибо, хорошо, а ты?"
+167,3,Intermediate 1,Basic Sentences,Saying Hello & Goodbye,"Bone, dankon, kaj vi?","Fine, thanks, and you?",元気です、ありがとう。あなたはいかがですか？,我很好，谢谢，你呢？,"잘 지내요, 고마워요. 당신은요?","Спасибо, хорошо, а ты?"
 168,3,Intermediate 1,Basic Sentences,Saying Hello & Goodbye,Ne tre bone,Not so well.,あまり良くありません。,不太好。,그다지 잘 지내지 못하고 있어요.,Не очень хорошо.
 169,3,Intermediate 1,Basic Sentences,Saying Hello & Goodbye,Tiel-tiel,So-so.,まあまあです。,马马虎虎。,그저 그래요.,Так себе.
 170,4,Intermediate 2,Basic Sentences,Saying Hello & Goodbye,Kio nova?,What's new?,最近どう？,有什么新鲜事？,새로운 소식이 있나요?,Что нового?
@@ -39,12 +39,12 @@
 193,1,Beginner 1,Basic Sentences,Good Wishes,Amuziĝu!,Have fun!,楽しんでね！,玩得开心！,즐겁게 보내세요!,Хорошо повеселиться!
 194,1,Beginner 1,Basic Sentences,Good Wishes,Zorgu pri vi!,Take care!,お元気で！,保重！,몸조심하세요!,Береги себя!
 195,2,Beginner 2,Basic Sentences,Good Wishes,Bonan tagon!,Have a nice day!,良い一日をお過ごしください。,祝你今天愉快！,좋은 하루 보내세요!,Хорошего дня!
-196,2,Beginner 2,Basic Sentences,Good Wishes,"Dankon, ankaŭ al vi!","Thanks, you too!",ありがとうございます。あなたもどうぞ！,谢谢，你也是！,"감사합니다, 좋은 하루 보내세요!","Спасибо, и тебе!"
-197,2,Beginner 2,Basic Sentences,Good Wishes,Ĉion plej bonan!,All the best!,ご健闘をお祈りします！,祝一切顺利！,행운을 빕니다!,Всего наилучшего!
+196,2,Beginner 2,Basic Sentences,Good Wishes,"Dankon, ankaŭ al vi!","Thanks, you too!",ありがとうございます。あなたもどうぞ！,谢谢，你也是！,감사합니다. 당신도요!,"Спасибо, и тебе!"
+197,2,Beginner 2,Basic Sentences,Good Wishes,Ĉion plej bonan!,All the best!,ご健闘をお祈りします！,祝一切顺利！,모든 일이 잘되길 바랍니다!,Всего наилучшего!
 198,2,Beginner 2,Basic Sentences,Good Wishes,Sanon!,Bless you!,お大事に！,长命百岁！,건강하세요!,Будь здоров!
 199,2,Beginner 2,Basic Sentences,Good Wishes,Resaniĝu baldaŭ!,Get well soon!,早くよくなってくださいね。,早日康复！,빨리 쾌차하세요!,Поправляйся скорее!
 200,2,Beginner 2,Basic Sentences,Good Wishes,Je via sano!,Cheers!,乾杯！,干杯！,건배!,Будем здоровы!
-201,2,Beginner 2,Basic Sentences,Good Wishes,Dormu bone!,Sleep well!,おやすみなさい。,晚安，祝你睡个好觉！,편안한 밤 되세요!,Спи крепко!
+201,2,Beginner 2,Basic Sentences,Good Wishes,Dormu bone!,Sleep well!,おやすみなさい。,晚安，祝你睡个好觉！,푹 주무세요!,Спи крепко!
 202,4,Intermediate 2,Basic Sentences,Good Wishes,Mi ĝojas aŭdi tion,Glad to hear it.,それを聞いてうれしいです。,很高兴听到这个消息。,그렇게 들으니 기쁘네요.,Рад это слышать.
 203,4,Intermediate 2,Basic Sentences,Good Wishes,Bonan vojaĝon!,Enjoy your trip!,良いご旅行を！,旅途愉快！,즐거운 여행 되세요!,Хорошей тебе поездки!
 204,4,Intermediate 2,Basic Sentences,Good Wishes,Bonan amuzon!,Have a good time!,楽しんでください！,祝你玩得愉快！,즐거운 시간 보내세요!,Желаю хорошо провести время!
@@ -63,8 +63,8 @@
 217,9,Expert 1,Basic Sentences,Good Wishes,"Kun via permeso, mi volus diri kelkajn vortojn","With your permission, I'd like to say a few words.",もしよろしければ、少しお話しさせていただきたいと思います。,如果您允许的话，我想说几句话。,허락해 주신다면 몇 말씀 드리고 싶습니다.,"С вашего разрешения, я бы хотела сказать несколько слов."
 218,9,Expert 1,Basic Sentences,Good Wishes,Bonŝancon por via unua tago en la lernejo!,Good luck on your first day at school.,初めての登校、頑張ってね。,祝你开学第一天顺利。,학교 첫날 잘 보내길 바랄게요.,Удачного тебе первого дня в школе.
 219,9,Expert 1,Basic Sentences,Good Wishes,Bonŝancon en via nova laboro!,Good luck on your new job!,新しいお仕事、頑張ってくださいね！,祝你新工作顺利！,새로운 직장에서 행운을 빌어요!,Удачи на новой работе!
-220,6,Advanced 1,Basic Sentences,Good Wishes,"Mi esperas, ke vi baldaŭ fartos pli bone",I hope you feel better soon.,どうか早く良くなりますように。,希望你早日康复。,얼른 나아지시길 바랍니다.,"Я надеюсь, тебе скоро станет лучше."
-221,6,Advanced 1,Basic Sentences,Good Wishes,Bonan vojaĝon hejmen!,Have a safe journey home!,どうぞお気をつけてお帰りください。,一路平安！,안전하게 귀가하세요!,Лёгкой дороги назад!
+220,6,Advanced 1,Basic Sentences,Good Wishes,"Mi esperas, ke vi baldaŭ fartos pli bone",I hope you feel better soon.,どうか早く良くなりますように。,希望你很快就能感觉好些。,얼른 나아지시길 바랍니다.,"Я надеюсь, тебе скоро станет лучше."
+221,6,Advanced 1,Basic Sentences,Good Wishes,Bonan vojaĝon hejmen!,Have a safe journey home!,どうぞお気をつけてお帰りください。,祝你回家一路平安！,안전하게 귀가하세요!,Лёгкой дороги назад!
 222,1,Beginner 1,Basic Sentences,Thanks,Dankon,Thank you.,ありがとうございます。,谢谢你。,감사합니다.,Спасибо.
 223,1,Beginner 1,Basic Sentences,Thanks,Nedankinde,You're welcome.,どういたしまして。,不客气。,천만에요.,Пожалуйста.
 224,1,Beginner 1,Basic Sentences,Thanks,"Ne, dankon","No, thanks.",いいえ、結構です。,不用了，谢谢。,"아니요, 괜찮아요.","Нет, спасибо."
@@ -232,7 +232,7 @@
 386,5,Intermediate 3,Basic Sentences,Congratulations,Feliĉan Tagon de Sankta Valenteno!,Happy Valentine's Day!,ハッピーバレンタインデー！,情人节快乐！,해피 발렌타인 데이!,С Днём святого Валентина!
 387,5,Intermediate 3,Basic Sentences,Congratulations,Feliĉan Patrintagon!,Happy Mother's Day!,母の日おめでとう！,母亲节快乐！,어머니의 날 축하드려요!,С Днём матери!
 388,5,Intermediate 3,Basic Sentences,Congratulations,Feliĉan Divalon!,Happy Diwali to you!,ディワリおめでとうございます！,祝你排灯节快乐！,행복한 디왈리 보내세요!,Поздравляю тебя с Дивали!
-389,4,Intermediate 2,Basic Sentences,Congratulations,Permesu al mi gratuli vin,Let me congratulate you.,お祝いを申し上げます。,让我祝贺你。,축하드립니다.,Позвольте вас поздравить.
+389,4,Intermediate 2,Basic Sentences,Congratulations,Permesu al mi gratuli vin,Let me congratulate you.,お祝いの言葉を述べさせてください。,让我祝贺你。,축하의 말씀을 드리고 싶습니다.,Позвольте вас поздравить.
 390,6,Advanced 1,Basic Sentences,Congratulations,Gratulon pro via diplomiĝo!,Congratulations on your graduation!,ご卒業おめでとうございます！,祝贺你毕业了！,졸업을 진심으로 축하합니다!,Поздравляю с окончанием университета!
 391,6,Advanced 1,Basic Sentences,Congratulations,Gratulon pro la nova laborposteno!,Congratulations on getting the job!,就職おめでとうございます！,恭喜你找到新工作！,취업을 축하해요!,Поздравляю с приёмом на работу!
 392,6,Advanced 1,Basic Sentences,Congratulations,Gratulon pro via novnaskito,Congratulations on your new baby.,ご出産おめでとうございます。,恭喜你喜获新生宝宝。,아기의 탄생을 진심으로 축하드립니다.,Поздравляю с новорождённым.
@@ -297,13 +297,13 @@
 451,6,Advanced 1,General Conversation,Making Yourself Understood,"Bonvolu ripeti, mi petas","Say that again, please.",もう一度お願いします。,请再说一遍。,다시 한 번 말씀해 주세요.,"Повторите, пожалуйста."
 452,7,Advanced 2,General Conversation,Making Yourself Understood,Ĉu vi povas paroli pli malrapide?,Can you speak more slowly?,もう少しゆっくり話していただけますか。,你能说慢一点吗？,좀 더 천천히 말씀해 주시겠어요?,Ты можешь говорить помедленнее?
 453,7,Advanced 2,General Conversation,Making Yourself Understood,Kiel oni prononcas ĉi tiun vorton?,How do you pronounce this word?,この単語はどのように発音しますか？,这个词怎么读？,이 단어는 어떻게 발음하나요?,Как произносится это слово?
-454,8,Advanced 3,General Conversation,Making Yourself Understood,Ĉu vi povas literumi ĝin?,Can you spell it?,つづりを教えてもらえますか？,你能拼出来吗？,철자 말씀해 주실 수 있나요?,Можешь произнести его по буквам?
+454,8,Advanced 3,General Conversation,Making Yourself Understood,Ĉu vi povas literumi ĝin?,Can you spell it?,つづりを一文字ずつ言ってもらえますか？,你能一个字母一个字母地拼读出来吗？,철자를 한 글자씩 불러 주실 수 있나요?,Можешь произнести его по буквам?
 455,7,Advanced 2,General Conversation,Making Yourself Understood,Mia korea estas sufiĉe malbona,My Korean is pretty bad.,韓国語はあまり得意ではありません。,我的韩语不太好。,제 한국어 실력은 많이 부족해요.,Мой корейский довольно плохой.
 456,7,Advanced 2,General Conversation,Making Yourself Understood,Parolu kun mi en la mandarena ĉina lingvo,Speak with me in Mandarin Chinese.,標準中国語（マンダリン）で話してください。,请用普通话和我交流。,저와 표준 중국어(만다린)로 대화해 주세요.,Говорите со мной на мандаринском диалекте китайского.
 457,6,Advanced 1,General Conversation,Making Yourself Understood,Vi ne havas akĉenton,You haven't got an accent.,なまりが全くないですね。,你没有口音。,당신은 악센트가 없네요.,У тебя нет акцента.
 458,8,Advanced 3,General Conversation,Making Yourself Understood,Pardonu? Kion vi diris?,Pardon? What did you say?,すみません、今なんとおっしゃいましたか？,不好意思，你刚才说什么？,"죄송해요, 뭐라고 말씀하셨나요?",Извините? Что вы сказали?
 459,8,Advanced 3,General Conversation,Making Yourself Understood,Kion signifas tiu vorto angle?,What does that word mean in English?,その単語は英語でどういう意味ですか？,那个词用英语是什么意思？,그 단어는 영어로 무슨 뜻인가요?,Что означает это слово на английском?
-460,9,Expert 1,General Conversation,Making Yourself Understood,Kiel oni skribas tion?,How do you spell that?,どのように綴りますか？,这个怎么拼写？,그거 철자가 어떻게 되나요?,Как это пишется?
+460,9,Expert 1,General Conversation,Making Yourself Understood,Kiel oni skribas tion?,How do you spell that?,それはどう書きますか？,那个怎么写？,그건 어떻게 쓰나요?,Как это пишется?
 461,8,Advanced 3,General Conversation,Making Yourself Understood,Kiel oni diras tion ĉeĥe?,How do you say it in Czech?,チェコ語で何と言いますか？,用捷克语怎么说？,체코어로 어떻게 말하나요?,Как это по-чешски?
 462,9,Expert 1,General Conversation,Making Yourself Understood,Kiel tio nomiĝas pole?,What is that called in Polish?,それはポーランド語で何と言いますか？,这个用波兰语怎么说？,그것을 폴란드어로 뭐라고 하나요?,Как это называется по-польски?
 463,9,Expert 1,General Conversation,Making Yourself Understood,Ĉu mi ĝuste ĝin prononcas?,Am I pronouncing it correctly?,発音は合っていますか？,我发音正确吗？,제가 발음을 제대로 하고 있나요?,Я правильно её произношу?
@@ -335,7 +335,7 @@
 489,8,Advanced 3,General Conversation,Agreeing & Disagreeing,"Mi ne pensas, ke iu ajn malkonsentus",I don't think anyone would disagree.,誰も異論はないと思います。,我想这点大家都会同意。,아무도 이견이 없을 것 같아요.,"Не думаю, что кто-нибудь не согласился бы."
 490,9,Expert 1,General Conversation,Agreeing & Disagreeing,Mi ne povas kontraŭdiri tion,I can't argue with that.,それには反論できません。,这我无可反驳。,그 말에는 반박할 수 없어요.,Я не могу с этим поспорить.
 491,7,Advanced 2,General Conversation,Agreeing & Disagreeing,Mi vidas nenian malhelpon,I can't see any objection.,特に支障は見当たりません。,我看不出有什么障碍。,딱히 걸림돌은 없어 보여요.,Я не вижу каких-либо препятствий.
-492,9,Expert 1,General Conversation,Agreeing & Disagreeing,"Mi ne povas diri, ke mi kunhavas vian vidpunkton",I can't say that I share your view.,あなたのご意見には賛同しかねます。,我不能说我同意你的看法。,저는 당신의 의견에 동의한다고 말할 수는 없어요.,"Не могу сказать, что я разделяю вашу точку зрения."
+492,9,Expert 1,General Conversation,Agreeing & Disagreeing,"Mi ne povas diri, ke mi kunhavas vian vidpunkton",I can't say that I share your view.,あなたと同じ見方をしているとは言えません。,我不能说我同意你的看法。,저는 당신의 의견에 동의한다고 말할 수는 없어요.,"Не могу сказать, что я разделяю вашу точку зрения."
 493,8,Advanced 3,General Conversation,Agreeing & Disagreeing,"Mi komprenas lian vidpunkton, sed mi tute malkonsentas kun ĝi","I can see his point, but I disagree with it completely.",彼の言いたいことは分かりますが、私はまったく同意できません。,我能理解他的观点，但我完全不同意。,"그의 말은 이해하지만, 전혀 동의하지 않습니다.","Я понимаю его точку зрения, но я полностью с ней не согласен."
 494,7,Advanced 2,General Conversation,Agreeing & Disagreeing,"Mi timas, ke vi eraras",I'm afraid you're mistaken.,申し訳ありませんが、それは誤解かと思います。,恐怕你搞错了。,죄송하지만 착각하신 것 같아요.,"Боюсь, вы ошибаетесь."
 495,9,Expert 1,General Conversation,Agreeing & Disagreeing,"Mi timas, ke tio estas sensencaĵo",I'm afraid that's nonsense.,恐れ入りますが、それはナンセンスです。,恐怕那是胡说八道。,그건 말도 안 돼요.,"Боюсь, это ерунда."
@@ -420,7 +420,7 @@
 574,3,Intermediate 1,General Conversation,Expressing Feelings,Kia domaĝo!,What a pity!,なんて残念なんでしょう。,太可惜了！,정말 안타깝네요!,Какая жалость!
 575,4,Intermediate 2,General Conversation,Expressing Feelings,Mi estas surprizita,I'm surprised.,驚きました。,我很惊讶。,놀랐어요.,Я удивлён.
 576,4,Intermediate 2,General Conversation,Expressing Feelings,Mi timas,I'm scared.,怖いです。,我害怕。,무서워요.,Я напугана.
-577,4,Intermediate 2,General Conversation,Expressing Feelings,Mi estas ekscitita,I'm excited.,楽しみです。,我很期待。,기대돼요.,Я взволнован.
+577,4,Intermediate 2,General Conversation,Expressing Feelings,Mi estas ekscitita,I'm excited.,気持ちが高ぶっています。,我很激动。,마음이 들떠요.,Я взволнован.
 578,4,Intermediate 2,General Conversation,Expressing Feelings,Mi maltrankvilas,I'm worried.,心配しています。,我有点担心。,걱정돼요.,Я обеспокоен.
 579,4,Intermediate 2,General Conversation,Expressing Feelings,Mi koleras,I'm angry.,腹が立っている。,我很生气。,화가 나요.,Я зол.
 580,5,Intermediate 3,General Conversation,Expressing Feelings,Mi ne certas,I'm not sure.,はっきりしません。,我不太确定。,잘 모르겠어요.,Я не уверен.
@@ -431,7 +431,7 @@
 585,5,Intermediate 3,General Conversation,Expressing Feelings,"Jes, ŝi plaĉas al mi","Yes, I like her.",はい、彼女のことが好きです。,是的，我喜欢她。,"네, 저는 그녀를 좋아해요.","Да, она мне нравится."
 586,8,Advanced 3,General Conversation,Expressing Feelings,Ni tiom fieras pri vi!,We're so proud of you!,あなたのことを本当に誇りに思います。,我们为你感到骄傲！,정말 자랑스러워요!,Мы так тобой гордимся!
 587,8,Advanced 3,General Conversation,Expressing Feelings,Kial vi ploras?,Why are you crying?,どうして泣いているの？,你怎么哭了？,왜 울고 있어요?,Почему ты плачешь?
-588,8,Advanced 3,General Conversation,Expressing Feelings,Mi bedaŭras tion aŭdi,Sorry to hear that.,それはお気の毒です。,很抱歉听到这个消息。,안타깝네요.,Жаль это слышать.
+588,8,Advanced 3,General Conversation,Expressing Feelings,Mi bedaŭras tion aŭdi,Sorry to hear that.,それはお気の毒です。,很抱歉听到这个消息。,그런 소식을 들으니 안타깝네요.,Жаль это слышать.
 589,8,Advanced 3,General Conversation,Expressing Feelings,Kia surprizo!,What a surprise!,なんて驚きなんだ！,真没想到！,정말 놀랍네요!,Вот так сюрприз!
 590,9,Expert 1,General Conversation,Expressing Feelings,Kia malŝanco!,Bad luck!,運が悪かったね。,真倒霉！,운이 안 좋네요!,Вот не везёт!
 591,6,Advanced 1,General Conversation,Expressing Feelings,Mi estas motivita,I'm motivated.,やる気があります。,我很有动力。,저는 의욕이 넘쳐요.,Я вдохновлена.
@@ -545,7 +545,7 @@
 699,1,Beginner 1,Emergencies,Emergency Situations,Kuru!,Run!,走って！,快跑！,뛰어요!,Беги!
 700,1,Beginner 1,Emergencies,Emergency Situations,Fajro!,Fire!,火事だ！,着火了！,불이야!,Пожар!
 701,1,Beginner 1,Emergencies,Emergency Situations,Estu singarda!,Be careful!,気をつけて！,小心！,조심하세요!,Будьте осторожны!
-702,2,Beginner 2,Emergencies,Emergency Situations,Voku la policon!,Call the police!,警察を呼んでください！,快报警！,경찰을 불러 주세요!,Вызовите полицию!
+702,2,Beginner 2,Emergencies,Emergency Situations,Voku la policon!,Call the police!,警察を呼んでください！,报警！,경찰을 불러 주세요!,Вызовите полицию!
 703,2,Beginner 2,Emergencies,Emergency Situations,Voku kuraciston!,Call a doctor!,医者を呼んでください！,快叫医生！,의사를 불러주세요!,Вызовите врача!
 704,2,Beginner 2,Emergencies,Emergency Situations,Bonvolu helpi min,Please help me.,助けてください。,请帮帮我。,도와주세요.,"Пожалуйста, помогите мне."
 705,2,Beginner 2,Emergencies,Emergency Situations,Ĝi urĝas!,It's urgent!,至急です！,很紧急！,긴급합니다!,Это срочно!
@@ -735,7 +735,7 @@
 889,1,Beginner 1,Making Friends,Place of Residence,Kie vi loĝas?,Where do you live?,どこに住んでいますか？,你住在哪里？,어디에 사시나요?,Где ты живёшь?
 890,1,Beginner 1,Making Friends,Place of Residence,Mi loĝas en Belgio,I live in Belgium.,私はベルギーに住んでいます。,我住在比利时。,저는 벨기에에 살고 있어요.,Я живу в Бельгии.
 891,2,Beginner 2,Making Friends,Place of Residence,Ĉu plaĉas al vi ĉi tie?,Do you like it here?,ここは気に入りましたか？,你喜欢这里吗？,여기 마음에 드세요?,Тебе здесь нравится?
-892,2,Beginner 2,Making Friends,Place of Residence,Ĉi tie tre plaĉas al mi,I like it a lot.,とても気に入っています。,我非常喜欢。,정말 마음에 들어요.,Мне тут очень нравится.
+892,2,Beginner 2,Making Friends,Place of Residence,Ĉi tie tre plaĉas al mi,I like it a lot.,ここがとても気に入っています。,我很喜欢这里。,여기가 정말 마음에 들어요.,Мне тут очень нравится.
 893,3,Intermediate 1,Making Friends,Place of Residence,Kun kiu vi loĝas?,Whom do you live with?,どなたと一緒に住んでいますか？,你和谁一起住？,누구와 함께 살고 있나요?,С кем ты живёшь?
 894,3,Intermediate 1,Making Friends,Place of Residence,Mi loĝas kun mia edzino,I live with my wife.,妻と一緒に暮らしています。,我和妻子一起生活。,저는 아내와 함께 살고 있어요.,Я живу со своей женой.
 895,2,Beginner 2,Making Friends,Place of Residence,Mi loĝas kun amikoj,I live with friends.,友人たちと一緒に暮らしています。,我和朋友一起住。,저는 친구들과 함께 살고 있어요.,Я живу с друзьями.
@@ -891,7 +891,7 @@
 1045,7,Advanced 2,Making Friends,Describing People,Mi uzas mian nazon por flari,I use my nose to smell.,私は鼻でにおいをかぎます。,我用鼻子闻气味。,저는 코로 냄새를 맡아요.,"Я использую свой нос, чтобы нюхать."
 1046,6,Advanced 1,Making Friends,Describing People,Mi havas buŝon por manĝi,I've got a mouth to eat with.,食べる口がある。,我有嘴巴可以吃东西。,저는 먹을 수 있는 입이 있어요.,"У меня есть рот, чтобы есть."
 1047,7,Advanced 2,Making Friends,Describing People,Mi havas du orelojn por aŭdi,I've got two ears to hear with.,私は聞くための耳が二つある。,我有两只耳朵可以听。,저는 들을 수 있는 두 귀가 있어요.,"У меня есть два уха, чтобы слышать."
-1048,7,Advanced 2,Making Friends,Describing People,Mi havas langon por gustumi,I've got a tongue to taste with.,味わうための舌がある。,我有一张能尝味道的舌头。,저에겐 맛을 볼 수 있는 혀가 있어요.,"У меня есть язык, чтобы чувствовать вкус."
+1048,7,Advanced 2,Making Friends,Describing People,Mi havas langon por gustumi,I've got a tongue to taste with.,味わうための舌がある。,我有舌头，可以尝出味道。,저에겐 맛을 볼 수 있는 혀가 있어요.,"У меня есть язык, чтобы чувствовать вкус."
 1049,6,Advanced 1,Making Friends,Describing People,Mi havas du piedojn por kuri,I've got two feet to run with.,走るための足が二本ある。,我有两只脚可以奔跑。,저에겐 달릴 수 있는 두 발이 있어요.,"У меня есть две ноги, чтобы бегать."
 1050,8,Advanced 3,Making Friends,Describing People,Kiel aspektas via pli juna fratino?,What does your little sister look like?,あなたの妹さんはどんな見た目ですか？,你妹妹长什么样？,여동생분은 어떻게 생겼어요?,Как выглядит твоя младшая сестра?
 1051,8,Advanced 3,Making Friends,Describing People,"Ŝi estas alta, svelta kaj bela","She's tall, thin and beautiful.",彼女は背が高く、細くて美しいです。,她身材高挑，苗条漂亮。,그녀는 키가 크고 날씬하며 아름다워요.,"Она высокая, стройная и красивая."
@@ -967,11 +967,11 @@
 1121,5,Intermediate 3,Making Friends,Arranging to Meet,Ĉu iu alia venos?,Is anyone else coming?,他に誰か来ますか？,还有其他人来吗？,다른 사람도 오나요?,Кто-нибудь ещё придет?
 1122,5,Intermediate 3,Making Friends,Arranging to Meet,Ĉu mi povas kunpreni mian amikon?,Can I bring my friend?,友人を連れて行ってもいいですか？,我可以带我的朋友一起吗？,제 친구도 데려가도 될까요?,Я могу взять с собой друга?
 1123,5,Intermediate 3,Making Friends,Arranging to Meet,Ĉu ni iru trinki ion?,Shall we go for a drink?,飲みに行きませんか？,要不要一起去喝一杯？,술 한잔 하러 갈까요?,Может нам пойти пропустить по бокальчику?
-1124,4,Intermediate 2,Making Friends,Arranging to Meet,Ĉu vi ŝatus aliĝi al ni?,Would you like to join us?,ご一緒しませんか？,你愿意加入我们吗？,저희와 함께하시겠어요?,Ты бы хотела присоединиться к нам?
+1124,4,Intermediate 2,Making Friends,Arranging to Meet,Ĉu vi ŝatus aliĝi al ni?,Would you like to join us?,私たちとご一緒しませんか？,你愿意加入我们吗？,저희와 함께하시겠어요?,Ты бы хотела присоединиться к нам?
 1125,4,Intermediate 2,Making Friends,Arranging to Meet,Je kioma horo ni renkontiĝu?,What time shall we meet?,何時に待ち合わせしましょうか？,我们几点见面？,몇 시에 만날까요?,Во сколько мы встречаемся?
 1126,4,Intermediate 2,Making Friends,Arranging to Meet,Kie ni renkontiĝu?,Where should we meet?,どこで待ち合わせしましょうか？,我们在哪里见面？,어디에서 만날까요?,Где бы нам встретиться?
 1127,8,Advanced 3,Making Friends,Arranging to Meet,Ĉu vi jam longe estas ĉi tie?,Have you been here long?,もう長くここにいらっしゃるんですか？,你在这里待很久了吗？,여기 오래 계셨어요?,Ты уже долго тут?
-1128,6,Advanced 1,Making Friends,Arranging to Meet,Ĉu vi volas veni kun mi?,Do you want to come with me?,一緒に来ない？,你想和我一起去吗？,저와 함께 가실래요?,Хочешь пойти со мной?
+1128,6,Advanced 1,Making Friends,Arranging to Meet,Ĉu vi volas veni kun mi?,Do you want to come with me?,私と一緒に来ない？,你想和我一起去吗？,저와 함께 가실래요?,Хочешь пойти со мной?
 1129,4,Intermediate 2,Making Friends,Arranging to Meet,Ĉu vi jam manĝis?,Have you eaten yet?,もう食事は済みましたか？,你吃了吗？,식사하셨어요?,Ты уже ела?
 1130,4,Intermediate 2,Making Friends,Arranging to Meet,Ni faru kafpaŭzon,Let's take a coffee break.,コーヒーブレイクにしましょう。,我们休息一下，去喝杯咖啡吧。,커피 한 잔 하면서 잠깐 쉬어요.,Давай попьём кофе.
 1131,5,Intermediate 3,Making Friends,Arranging to Meet,Ĉu vi ŝatus promeni?,Would you like to go for a walk?,散歩に行きませんか？,你想去散步吗？,산책하러 가실래요?,Ты бы хотела прогуляться?
@@ -979,7 +979,7 @@
 1133,7,Advanced 2,Making Friends,Arranging to Meet,Ni iru hodiaŭ al la saŭno,Let's go to the sauna today.,今日はサウナに行こう。,今天我们去桑拿吧。,오늘 사우나에 가요.,Давай пойдём сегодня в сауну.
 1134,6,Advanced 1,Making Friends,Arranging to Meet,Ni renkontiĝu je la oka,Let's meet at eight o'clock.,8時に会いましょう。,我们八点见。,여덟 시에 만나요.,Давай встретимся в восемь часов.
 1135,7,Advanced 2,Making Friends,Arranging to Meet,"Vi venos, ĉu ne?","You will come, won't you?",来てくれるよね？,你会来吧？,오실 거죠?,"Ты ведь придёшь, правда?"
-1136,6,Advanced 1,Making Friends,Arranging to Meet,Ĉu vi rememorigos min?,Will you remind me?,私に思い出させてくれる？,你会提醒我吗？,저에게 다시 한 번 상기시켜 주시겠어요?,Ты мне напомнишь?
+1136,6,Advanced 1,Making Friends,Arranging to Meet,Ĉu vi rememorigos min?,Will you remind me?,忘れないように、また声をかけてくれる？,你会提醒我吗？,잊지 않게 다시 한번 알려 주실래요?,Ты мне напомнишь?
 1137,6,Advanced 1,Making Friends,Arranging to Meet,Ĉu vi atendis longe?,Have you been waiting long?,お待たせしましたか？,你等很久了吗？,오래 기다리셨나요?,Ты долго ждал?
 1138,5,Intermediate 3,Making Friends,Arranging to Meet,Kien vi volus iri?,Where would you like to go?,どこに行きたいですか？,你想去哪里？,어디로 가고 싶으세요?,Куда бы ты хотела пойти?
 1139,5,Intermediate 3,Making Friends,Arranging to Meet,Mi ŝatus iri al la kinejo,I'd like to go to the cinema.,映画館に行きたいです。,我想去看电影。,영화관에 가고 싶어요.,Я бы хотела пойти в кино.
@@ -1000,7 +1000,7 @@
 1154,9,Expert 1,Making Friends,Arranging to Meet,"Ĉu ni povas aranĝi tion iom pli malfrue, ekzemple je la 16-a horo?","Can we make it a bit later, say 4 p.m.?",もう少し遅い時間にして、例えば午後4時にするのはどうでしょうか？,我们能不能稍微晚一点，比如下午四点？,"조금 더 늦게, 예를 들어 오후 4시로 할 수 있을까요?","Мы можем сделать это чуть позже, скажем, в 4 часа дня?"
 1155,10,Expert 2,Making Friends,Arranging to Meet,"Sciigu min, se vi povos veni",Let me know if you can make it.,来られるようなら、知らせてください。,能来的话请告诉我。,오실 수 있으면 알려 주세요.,"Дай мне знать, если ты придёшь."
 1156,10,Expert 2,Making Friends,Arranging to Meet,"Sinjoroj, ni povas ludi partion de golfo","Gentlemen, we can play a round of golf.",皆さん、ゴルフを楽しんでみてはいかがでしょうか。,先生们，我们可以打一场高尔夫。,"신사 여러분, 골프 한 판 즐기시는 건 어떠세요?","Господа, мы можем сыграть партию в гольф."
-1157,1,Beginner 1,Making Friends,Accepting  & Declining,Certe,Sure.,いいですよ。,当然。,"네, 알겠습니다.",Конечно.
+1157,1,Beginner 1,Making Friends,Accepting  & Declining,Certe,Sure.,いいですよ。,当然。,그럼요.,Конечно.
 1158,1,Beginner 1,Making Friends,Accepting  & Declining,"Pardonu, mi ne povas","Sorry, I can't.",申し訳ありませんが、できません。,抱歉，我做不到。,죄송하지만 할 수 없습니다.,"Прости, не могу."
 1159,1,Beginner 1,Making Friends,Accepting  & Declining,Bone!,All right!,了解しました！,好的！,알겠습니다!,Ладно!
 1160,2,Beginner 2,Making Friends,Accepting  & Declining,Sonas bone,Sounds good.,いいですね。,听起来不错。,좋아요.,Хорошо.
@@ -1101,7 +1101,7 @@
 1255,4,Intermediate 2,Dating,On a Date,Ĉu vi povas rakonti al mi pli pri vi?,Can you tell me more about yourself?,もう少しご自身について教えていただけますか？,你能多介绍一下你自己吗？,당신에 대해 좀 더 말씀해 주시겠어요?,Ты можешь рассказать побольше о себе?
 1256,7,Advanced 2,Dating,On a Date,Ĉu vi havas fotojn de vi mem?,Have you got any pictures of yourself?,ご自身の写真はお持ちですか？,你有自己的照片吗？,혹시 본인 사진이 있으신가요?,У тебя есть какие-нибудь фотографии с собой?
 1257,8,Advanced 3,Dating,On a Date,Ĉu vi scias kuiri?,Do you know how to cook?,料理はできますか？,你会做饭吗？,요리할 줄 아세요?,Ты умеешь готовить?
-1258,8,Advanced 3,Dating,On a Date,Mi bakis ĉi tiun kukon por vi,I made this cake for you.,あなたのためにこのケーキを作りました。,我特意为你做了这个蛋糕。,이 케이크는 당신을 위해 만들었어요.,Я испёк этот торт для тебя.
+1258,8,Advanced 3,Dating,On a Date,Mi bakis ĉi tiun kukon por vi,I made this cake for you.,あなたのためにこのケーキを焼きました。,我特意为你烤了这个蛋糕。,당신을 위해 이 케이크를 구웠어요.,Я испёк этот торт для тебя.
 1259,7,Advanced 2,Dating,On a Date,Mi ĝuas pasigi tempon kun vi,I enjoy spending time with you.,あなたと一緒に過ごす時間が楽しいです。,我很喜欢和你在一起。,당신과 함께 시간을 보내는 것이 즐거워요.,Мне нравится проводить с тобой время.
 1260,8,Advanced 3,Dating,On a Date,Mi amas vin el mia tuta koro,I love you with all my heart.,心の底からあなたを愛しています。,我全心全意地爱你。,진심을 다해 당신을 사랑해요.,Я люблю тебя всем сердцем.
 1261,8,Advanced 3,Dating,On a Date,Mi volas doni al vi donacon,I want to give you a gift.,あなたにプレゼントを贈りたいです。,我想送你一份礼物。,당신에게 선물을 드리고 싶어요.,Я хочу подарить тебе подарок.
@@ -1133,7 +1133,7 @@
 1287,8,Advanced 3,Dating,Compliments,Vi havas belan nomon,You've got a beautiful name.,とても素敵なお名前ですね。,你的名字真好听。,아름다운 이름을 가지고 계시네요.,У вас красивое имя.
 1288,10,Expert 2,Dating,Compliments,Vi havas mirindan guston pri vestoj,You've got wonderful taste in clothes.,服のセンスが本当に素敵ですね。,你的穿衣品味真棒。,옷을 정말 멋지게 잘 고르시네요.,У вас чудесный вкус в одежде.
 1289,10,Expert 2,Dating,Compliments,Mi pensis pri vi la tutan tagon,I have been thinking about you all day.,一日中あなたのことを考えていました。,我一整天都在想着你。,하루 종일 당신 생각만 했어요.,Я думал о тебе весь день.
-1290,10,Expert 2,Dating,Compliments,"Estas tre afable de vi diri tion, dankon","That's very kind of you to say so, thank you.",そう言っていただけて嬉しいです。ありがとうございます。,谢谢你的夸奖，你太客气了。,그렇게 말씀해 주셔서 정말 감사합니다.,"Очень приятно слышать это от тебя, спасибо."
+1290,10,Expert 2,Dating,Compliments,"Estas tre afable de vi diri tion, dankon","That's very kind of you to say so, thank you.",そう言っていただけて嬉しいです。ありがとうございます。,您这么说真是太好了，谢谢。,그렇게 말씀해 주셔서 정말 감사합니다.,"Очень приятно слышать это от тебя, спасибо."
 1291,1,Beginner 1,Dating,Wedding,Mi amas vin,I love you.,愛してる。,我爱你。,사랑해요.,Я люблю тебя.
 1292,1,Beginner 1,Dating,Wedding,Mi ankaŭ amas vin,I love you too.,私もあなたのことが大好きです。,我也爱你。,저도 사랑해요.,Я тоже тебя люблю.
 1293,1,Beginner 1,Dating,Wedding,Kisu min,Kiss me.,キスして。,吻我。,키스해 주세요.,Поцелуй меня.
@@ -1143,7 +1143,7 @@
 1297,3,Intermediate 1,Dating,Wedding,Mi invitas vin al la nupto,I invite you to the wedding.,結婚式にご招待いたします。,我邀请你参加婚礼。,결혼식에 초대합니다.,Я приглашаю тебя на свадьбу!
 1298,3,Intermediate 1,Dating,Wedding,Gratulon pro via fianĉiĝo!,Congratulations on your engagement!,ご婚約おめでとうございます！,恭喜你们订婚！,약혼을 축하드려요!,Поздравляю тебя с помолвкой!
 1299,4,Intermediate 2,Dating,Wedding,Gratulon al la novgeedzoj!,Congratulations to the bride and groom!,ご結婚おめでとうございます。,恭喜两位新人！,"신랑 신부님, 결혼을 진심으로 축하드립니다!",Поздравляю невесту и жениха!
-1300,4,Intermediate 2,Dating,Wedding,"Mi esperas, ke vi ambaŭ estos tre feliĉaj kune",I hope you will both be very happy together.,お二人の末永いお幸せをお祈りしています。,希望你们俩能够幸福美满。,두 분이 함께 항상 행복하시길 바랍니다.,"Надеюсь, вы оба будете очень счастливы вместе."
+1300,4,Intermediate 2,Dating,Wedding,"Mi esperas, ke vi ambaŭ estos tre feliĉaj kune",I hope you will both be very happy together.,お二人がともに幸せな日々を送れますように。,希望你们俩能够幸福美满。,두 분이 함께 항상 행복하시길 바랍니다.,"Надеюсь, вы оба будете очень счастливы вместе."
 1301,8,Advanced 3,Dating,Wedding,Fraŭlino Wayne baldaŭ fariĝos sinjorino Jones,Miss Wayne is soon to become Mrs Jones.,ウェインさんはもうすぐジョーンズ夫人になります。,韦恩小姐很快就要成为琼斯太太了。,웨인 양은 곧 존스 부인이 될 예정이에요.,Мисс Уэйн скоро станет миссис Джонс.
 1302,4,Intermediate 2,Dating,Wedding,Venu kaj festu kun ni ilian fianĉiĝon,Come and join us to celebrate their engagement.,お二人のご婚約をお祝いする会にぜひご参加ください。,欢迎大家一起来庆祝他们的订婚。,그들의 약혼을 축하하는 자리에 함께해 주세요.,Приходите и отпразднуйте с нами их помолвку.
 1303,4,Intermediate 2,Dating,Wedding,Ni ĝojas inviti vin al nia geedziĝo,We are delighted to invite you to our wedding.,私たちの結婚式にご招待できることを大変嬉しく思います。,我们诚挚地邀请您参加我们的婚礼。,저희 결혼식에 여러분을 초대하게 되어 매우 기쁩니다.,Мы рады пригласить вас на нашу свадьбу.
@@ -1153,7 +1153,7 @@
 1307,6,Advanced 1,Dating,Wedding,"Dankon, ke vi venis ĉi tien hodiaŭ",Thank you for coming here today.,本日はお越しいただき、ありがとうございます。,感谢大家今天的到来。,오늘 이 자리에 와주셔서 감사합니다.,"Спасибо, что пришли сюда сегодня."
 1308,6,Advanced 1,Dating,Wedding,Ni ĝojas anonci la fianĉiĝon de nia filino,We are happy to announce the engagement of our daughter.,このたび、娘の婚約が整いましたことをご報告申し上げます。,我们很高兴地宣布我们的女儿订婚了。,저희 딸의 약혼 소식을 기쁘게 전해드립니다.,Мы рады объявить о помолвке нашей дочери.
 1309,6,Advanced 1,Dating,Wedding,Ĉu vi jam decidis pri la dato de la geedziĝo?,Have you decided upon the big day yet?,もう結婚式の日取りは決まりましたか？,你们决定好婚礼日期了吗？,결혼식 날짜는 정하셨나요?,Вы уже определились с датой свадьбы?
-1310,6,Advanced 1,Dating,Wedding,Mi deziras al vi ambaŭ ĉian feliĉon de la mondo,Wishing the both of you all the happiness in the world.,お二人の幸せがこの上なく続きますように。,祝你们俩幸福美满，万事如意。,두 분께 세상 모든 행복이 가득하시길 바랍니다.,Желаю вам обоим вселенского счастья.
+1310,6,Advanced 1,Dating,Wedding,Mi deziras al vi ambaŭ ĉian feliĉon de la mondo,Wishing the both of you all the happiness in the world.,お二人に世界中のあらゆる幸せが訪れますように。,祝你们俩幸福美满，万事如意。,두 분께 세상 모든 행복이 가득하시길 바랍니다.,Желаю вам обоим вселенского счастья.
 1311,10,Expert 2,Dating,Wedding,Gratulon okaze de via porcelana geedziĝa jubileo!,Congratulations on your Porcelain Wedding Anniversary!,磁器婚式、おめでとうございます！,祝贺你们迎来瓷婚纪念日！,도자기 결혼기념일을 진심으로 축하드립니다!,Поздравляю вас с фарфоровой свадьбой!
 1312,10,Expert 2,Dating,Wedding,Gratulon okaze de via arĝenta nupto!,Congratulations on your Silver Wedding Anniversary!,銀婚式おめでとうございます！,祝贺你们银婚纪念日快乐！,은혼식을 진심으로 축하드립니다!,Поздравляю вас с серебряной свадьбой!
 1313,10,Expert 2,Dating,Wedding,Gratulojn okaze de via perla geedziĝa datreveno!,Congratulations on your Pearl Wedding Anniversary!,真珠婚式おめでとうございます！,祝贺你们珍珠婚纪念日快乐！,진주 결혼기념일을 진심으로 축하드립니다!,Поздравляю вас с жемчужной свадьбой!
@@ -1303,7 +1303,7 @@
 1457,9,Expert 1,Education,Student Life,Ĉu plaĉis al vi la raporto pri sanservo?,Did you like the report on healthcare?,医療サービスに関する報告書は気に入りましたか？,你觉得那份关于医疗服务的报告怎么样？,보건 서비스에 관한 보고서가 마음에 드셨나요?,Вам понравился доклад о здравоохранении?
 1458,10,Expert 2,Education,Student Life,Ili faras esploradon en la kampo de fiziko,They do research in the field of physics.,彼らは物理学の分野で研究を行っています。,他们从事物理领域的研究。,그들은 물리학 분야에서 연구를 합니다.,Они проводят исследование в области физики.
 1459,10,Expert 2,Education,Student Life,Ĉu ĉi tiu kampo estis esplorita antaŭe?,Has this field been researched before?,この分野はこれまでに研究されたことがありますか？,这个领域以前有人研究过吗？,이 분야에 대한 연구가 이전에 있었나요?,Эта область изучалась ранее?
-1460,10,Expert 2,Education,Student Life,Kiu proponis tiun ideon?,Who proposed that idea?,そのアイデアを提案したのは誰ですか？,这个想法是谁最早提出的？,이 아이디어는 누가 처음 제안했나요?,Кто выдвинул эту идею?
+1460,10,Expert 2,Education,Student Life,Kiu proponis tiun ideon?,Who proposed that idea?,そのアイデアを提案したのは誰ですか？,这个想法是谁提出来的？,그 아이디어는 누가 제안했나요?,Кто выдвинул эту идею?
 1461,10,Expert 2,Education,Student Life,Kiu estas la inventinto de la telefono?,Who is the inventor of the telephone?,電話の発明者は誰ですか。,电话的发明者是谁？,전화기의 발명가는 누구인가요?,Кто изобретатель телефона?
 1462,10,Expert 2,Education,Student Life,Ĉu vi konas la laboron de Maria Curie?,Are you familiar with the work of Marie Curie?,マリー・キュリーの業績についてご存知ですか？,你了解玛丽·居里的研究成果吗？,마리 퀴리의 업적에 대해 잘 알고 계신가요?,Вы знакомы с работой Марии Кюри?
 1463,6,Advanced 1,Education,Student Life,Kiom da ekzamenoj vi havas ĉi-semestre?,How many exams have you got this semester?,今学期は試験がいくつありますか？,你这学期有几门考试？,이번 학기에 시험이 몇 개나 있나요?,Сколько экзаменов у тебя в этом семестре?
@@ -1422,9 +1422,9 @@
 1576,2,Beginner 2,Jobs,Employment Status,Mi estas studentino,I'm a student.,私は学生です。,我是学生。,저는 학생이에요.,Я студентка.
 1577,2,Beginner 2,Jobs,Employment Status,Mi laboras plentempe,I work full-time.,私はフルタイムで働いています。,我全职工作。,저는 풀타임으로 일하고 있어요.,Я работаю на полную ставку.
 1578,2,Beginner 2,Jobs,Employment Status,Mi estas memstara laboristo,I am a freelancer.,私はフリーランスです。,我是自由职业者。,저는 프리랜서입니다.,Я фрилансер.
-1579,2,Beginner 2,Jobs,Employment Status,Mi ne laboras,I don't work.,仕事はしていません。,我没有工作。,저는 일하지 않아요.,Я не работаю.
+1579,2,Beginner 2,Jobs,Employment Status,Mi ne laboras,I don't work.,仕事はしていません。,我不工作。,저는 일하지 않아요.,Я не работаю.
 1580,4,Intermediate 2,Jobs,Employment Status,Mi laboras hejme,I work at home.,自宅で仕事をしています。,我在家工作。,저는 집에서 일해요.,Я работаю дома.
-1581,4,Intermediate 2,Jobs,Employment Status,Mi estas senlabora,I'm unemployed.,無職です。,我失业了。,저는 현재 무직입니다.,Я безработный.
+1581,4,Intermediate 2,Jobs,Employment Status,Mi estas senlabora,I'm unemployed.,無職です。,我没有工作。,저는 현재 무직입니다.,Я безработный.
 1582,4,Intermediate 2,Jobs,Employment Status,Mi estas emerita,I'm retired.,退職しています。,我已经退休了。,저는 은퇴했습니다.,Я на пенсии.
 1583,4,Intermediate 2,Jobs,Employment Status,Mi estas dommastrino,I am a housewife.,専業主婦です。,我是家庭主妇。,저는 주부예요.,Я домохозяйка.
 1584,5,Intermediate 3,Jobs,Employment Status,Mi serĉas laboron,I'm looking for a job.,仕事を探しています。,我正在找工作。,저는 일자리를 찾고 있어요.,Я ищу работу.
@@ -1436,7 +1436,7 @@
 1590,7,Advanced 2,Jobs,Employment Status,Ŝi estas en patrina forpermeso,She's on maternity leave.,彼女は産休中です。,她正在休产假。,그녀는 출산 휴가 중이에요.,Она в декретном отпуске.
 1591,7,Advanced 2,Jobs,Employment Status,Li estas en patra forpermeso,He's on paternity leave.,彼は育児休暇を取っています。,他正在休陪产假。,그는 육아휴직 중이에요.,Он в отпуске по уходу за ребёнком.
 1592,8,Advanced 3,Jobs,Employment Status,Mi nuntempe partoprenas kurson,I'm on a course at the moment.,今、講座を受講しています。,我现在正在上课。,저는 지금 강의를 듣고 있어요.,Я сейчас на курсах.
-1593,8,Advanced 3,Jobs,Employment Status,Mi momente ne laboras,I'm not working at the moment.,今は仕事をしていません。,我目前没有工作。,현재는 일하고 있지 않습니다.,Я сейчас не работаю.
+1593,8,Advanced 3,Jobs,Employment Status,Mi momente ne laboras,I'm not working at the moment.,今は仕事をしていません。,我现在没在工作。,현재는 일하고 있지 않습니다.,Я сейчас не работаю.
 1594,8,Advanced 3,Jobs,Employment Status,Mi estas partnero en advokata firmao,I'm a partner in a law firm.,私は法律事務所のパートナーです。,我是律师事务所的合伙人。,저는 로펌의 파트너입니다.,Я партнёр юридической фирмы.
 1595,8,Advanced 3,Jobs,Employment Status,Mi havas propran komercon,I've got my own business.,自分の事業をしています。,我有自己的生意。,저는 제 사업을 하고 있어요.,У меня свой бизнес.
 1596,10,Expert 2,Jobs,Employment Status,Mi faras iom da volontula laboro,I do some voluntary work.,ボランティア活動をしています。,我做一些志愿工作。,저는 자원봉사를 하고 있어요.,Я выполняю волонтёрскую работу.
@@ -1589,7 +1589,7 @@
 1743,10,Expert 2,Jobs,At the Interview,Miaj kvalifikoj respondas al la postuloj de ĉi tiu posteno,My qualifications match this position's requirements.,私の資格はこのポジションの要件に合致しています。,我的资历符合这个职位的要求。,제 자격은 이 직무의 요구 사항에 부합합니다.,Моя квалификация соответствует требованиям этой вакансии.
 1744,9,Expert 1,Jobs,At the Interview,Kiuj estas viaj fortaĵoj kaj malfortaĵoj?,What are your strengths and weaknesses?,あなたの強みと弱みは何ですか。,你的优点和缺点是什么？,당신의 강점과 약점은 무엇인가요?,Каковы ваши сильные и слабые стороны?
 1745,9,Expert 1,Jobs,At the Interview,Miaj fortaj flankoj estas lojaleco kaj akurateco,My strengths are loyalty and punctuality.,私の強みは、忠誠心と時間を守ることです。,我的优点是忠诚和守时。,저의 강점은 충성심과 시간 엄수입니다.,Мои сильные стороны - это преданность и пунктуальность.
-1746,10,Expert 2,Jobs,At the Interview,Kiuj estas viaj salajraj atendoj?,What are your salary expectations?,ご希望の年収をお聞かせいただけますか。,您的薪资期望是多少？,희망 연봉은 어느 정도로 생각하고 계신가요?,Каковы ваши зарплатные ожидания?
+1746,10,Expert 2,Jobs,At the Interview,Kiuj estas viaj salajraj atendoj?,What are your salary expectations?,ご希望の給与額をお聞かせいただけますか。,您的薪资期望是多少？,희망 급여는 어느 정도로 생각하고 계신가요?,Каковы ваши зарплатные ожидания?
 1747,10,Expert 2,Jobs,At the Interview,Kiom oni pagis al vi en via antaŭa laboro?,How much were you paid in your last job?,前職ではどのくらいの給与をもらっていましたか？,你上一份工作的薪资是多少？,이전 직장에서 얼마를 받으셨나요?,Сколько вам платили на предыдущей работе?
 1748,10,Expert 2,Jobs,At the Interview,Mi ne havas laborsperton en ĉi tiu kampo,I've got no work experience in this field.,この分野での職務経験はありません。,我在这个领域没有任何工作经验。,이 분야에서는 근무 경험이 없습니다.,У меня нет опыта работы в этой области.
 1749,4,Intermediate 2,Jobs,Recommendation Letter,Li estas laborema homo,He's a hard-working person.,彼はとても勤勉な人です。,他是个勤奋的人。,그는 성실하게 일하는 사람이에요.,Он трудолюбивый человек.
@@ -1658,8 +1658,8 @@
 1812,10,Expert 2,Travel,Asking Directions,Kiom da tempo mi bezonos por piediri tien?,How long will it take me to walk there?,そこまで歩いてどれくらいかかりますか？,我走到那里需要多长时间？,거기까지 걸어서 얼마나 걸릴까요?,Сколько времени у меня займёт дойти туда?
 1813,10,Expert 2,Travel,Asking Directions,"Bonvolu montri sur ĉi tiu mapo, kie mi nun troviĝas",Please point out where I am on this map.,この地図の中で私がいる場所を教えてください。,请帮我指出我在这张地图上的位置。,이 지도에서 제가 어디에 있는지 알려주세요.,"Пожалуйста, покажите на карте, где я сейчас нахожусь."
 1814,10,Expert 2,Travel,Asking Directions,Mi malfacile orientiĝas,I'm having trouble finding my way around.,道がよくわからなくて困っています。,我有点找不到路。,길을 찾는 데 어려움을 겪고 있어요.,Я не могу сориентироваться.
-1815,1,Beginner 1,Travel,Giving Directions,Maldekstren,Left,左,左边,왼쪽,Налево.
-1816,1,Beginner 1,Travel,Giving Directions,Dekstren,Right,右,右边,오른쪽,Направо.
+1815,1,Beginner 1,Travel,Giving Directions,Maldekstren,Left,左へ,往左,왼쪽으로,Налево.
+1816,1,Beginner 1,Travel,Giving Directions,Dekstren,Right,右へ,往右,오른쪽으로,Направо.
 1817,1,Beginner 1,Travel,Giving Directions,Revenu,Go back.,戻ってください。,返回。,돌아가세요.,Вернитесь назад.
 1818,1,Beginner 1,Travel,Giving Directions,Mi povas montri al vi,I can show you.,私がご案内します。,我可以指给你看。,제가 보여드릴 수 있어요.,Я могу вам показать.
 1819,2,Beginner 2,Travel,Giving Directions,Ĝuste ĉi tie,Right here.,ここです。,就在这里。,바로 여기입니다.,Прямо здесь.
@@ -1686,7 +1686,7 @@
 1840,6,Advanced 1,Travel,Giving Directions,Vi prefere prenu la buson,You'd better take the bus.,バスで行ったほうがいいですよ。,你最好坐公交车。,버스를 타는 게 좋겠어요.,Вам лучше поехать на автобусе.
 1841,9,Expert 1,Travel,Giving Directions,Iru plu rekte antaŭen ĉirkaŭ unu kilometron,Continue straight ahead for about a kilometre.,このまま約1キロまっすぐ進んでください。,一直往前走大约一公里。,약 1킬로미터 정도 곧장 앞으로 가세요.,Продолжайте идти прямо около километра.
 1842,6,Advanced 1,Travel,Giving Directions,"Pardonu, mi ne scias la vojon","Sorry, I don't know the way.",申し訳ありませんが、道がわかりません。,对不起，我不认识路。,"죄송하지만, 길을 잘 모르겠어요.","Извините, я не знаю дорогу."
-1843,6,Advanced 1,Travel,Giving Directions,Ĝi estas je du paŝoj,It's a short walk.,すぐ近くです。,走过去很近。,가까운 거리예요.,Это в двух шагах.
+1843,6,Advanced 1,Travel,Giving Directions,Ĝi estas je du paŝoj,It's a short walk.,すぐ近くです。,走过去很近。,바로 코앞이에요.,Это в двух шагах.
 1844,7,Advanced 2,Travel,Giving Directions,Estas proksimume kvinminuta piediro,It's about a five-minute walk.,歩いて5分ほどです。,步行大约五分钟。,걸어서 약 5분 정도 걸려요.,Это примерно в пяти минутах ходьбы.
 1845,7,Advanced 2,Travel,Giving Directions,Ĝi estas sufiĉe malproksime de ĉi tie,It's quite far from here.,ここからはかなり遠いです。,离这里挺远的。,여기서 꽤 멀어요.,Это довольно далеко отсюда.
 1846,7,Advanced 2,Travel,Giving Directions,Ĝi estas proksime de la superbazaro,It's near the supermarket.,スーパーの近くです。,就在超市附近。,슈퍼마켓 근처에 있어요.,Это рядом с супермаркетом.
@@ -2100,7 +2100,7 @@
 2254,3,Intermediate 1,Car,Driving & Parking,Ĉu vi havas vojmapon?,Have you got a road map?,地図をお持ちですか？,你有地图吗？,도로 지도가 있으신가요?,У тебя есть дорожная карта?
 2255,3,Intermediate 1,Car,Driving & Parking,Ĉu ĉi tie estas loko por halti?,Is there a lay-by?,ここで停まれる場所はありますか？,这里有能临时停一下车的地方吗？,여기서 차를 세울 곳이 있나요?,Здесь есть площадка для остановки?
 2256,4,Intermediate 2,Car,Driving & Parking,La trafiko estis terura hodiaŭ,The traffic was terrible today.,今日は渋滞がひどかったです。,今天的交通太糟糕了。,오늘 교통이 정말 심각했어요.,Сегодня было ужасное движение.
-2257,4,Intermediate 2,Car,Driving & Parking,Ĉu vi trapasis vian stiradan ekzamenon?,Have you passed your driving test?,運転免許の試験には合格しましたか？,你通过驾驶考试了吗？,운전면허 시험에 합격하셨나요?,Ты сдал экзамен по вождению?
+2257,4,Intermediate 2,Car,Driving & Parking,Ĉu vi sukcese trapasis vian stiradan ekzamenon?,Have you passed your driving test?,運転免許の試験には合格しましたか？,你通过驾驶考试了吗？,운전면허 시험에 합격하셨나요?,Ты сдал экзамен по вождению?
 2258,4,Intermediate 2,Car,Driving & Parking,Ĉu vi konas ĉi tiujn vojsignojn?,Do you know these road signs?,これらの道路標識をご存知ですか？,你认识这些交通标志吗？,이 도로 표지판들을 알고 계신가요?,Ты знаешь эти дорожные знаки?
 2259,4,Intermediate 2,Car,Driving & Parking,Ĉi tiu estas unudirekta strato,This is a one-way street.,ここは一方通行です。,此路为单行道。,여기는 일방통행 도로입니다.,Это улица с односторонним движением.
 2260,4,Intermediate 2,Car,Driving & Parking,Ĉi tiu strato estas nur por piedirantoj,This is a pedestrian street only.,ここは歩行者専用通りです。,此路仅供行人通行。,이곳은 보행자 전용 거리입니다.,Эта улица только для пешеходов.
@@ -2511,7 +2511,7 @@
 2665,7,Advanced 2,Hotel,Booking a Room,Ĉu estas io pli trankvila?,Is there anything quieter?,もっと静かな部屋はありますか？,还有更安静的吗？,이보다 더 조용한 것이 있나요?,Есть что-нибудь потише?
 2666,7,Advanced 2,Hotel,Booking a Room,Ĉu vi havas ion pli grandan?,Have you got anything bigger?,もう少し大きい部屋はありますか？,有更大一点的吗？,더 큰 방이 있나요?,У вас есть что-нибудь побольше?
 2667,7,Advanced 2,Hotel,Booking a Room,Mi ŝatus rezervi ĉambron por kvar noktoj,I would like to book a room for four nights.,4泊でお部屋を予約したいのですが。,我想预订一个房间，住四晚。,4박 동안 객실을 예약하고 싶습니다.,Я бы хотел забронировать номер на четыре ночи.
-2668,10,Expert 2,Hotel,Booking a Room,Ĉu estus eble rezervi la ĉambron por alia dato?,Would it be possible to book the room for another date?,別の日程でお部屋を予約することは可能でしょうか。,可以改期预订这个房间吗？,다른 날짜로 방을 예약할 수 있을까요?,Было бы возможно забронировать номер на другую дату?
+2668,10,Expert 2,Hotel,Booking a Room,Ĉu estus eble rezervi la ĉambron por alia dato?,Would it be possible to book the room for another date?,別の日程でお部屋を予約することは可能でしょうか。,可以选个别的日子订这个房间吗？,다른 날짜로 방을 예약할 수 있을까요?,Было бы возможно забронировать номер на другую дату?
 2669,10,Expert 2,Hotel,Booking a Room,"Ĉu vi ŝatus, ke mi metu vin sur nian atendoliston?",Would you like me to put you on our waiting list?,ウェイティングリストにお名前をお載せしましょうか？,需要我把您加入我们的等候名单吗？,대기자 명단에 올려드릴까요?,"Вы бы хотели, чтобы я поставил вас на лист ожидания?"
 2670,10,Expert 2,Hotel,Booking a Room,Mi konfirmis la rezervon en Riado,I confirmed the reservation in Riyadh.,リヤドでの予約を確認しました。,我已经确认了利雅得的预订。,리야드에서 예약을 확인했습니다.,Я подтвердил бронирование в Эр-Рияде.
 2671,9,Expert 1,Hotel,Booking a Room,Mi ŝatus nuligi mian rezervon,I'd like to cancel my reservation.,予約をキャンセルしたいのですが。,我想取消我的预订。,예약을 취소하고 싶어요.,Я бы хотела отменить своё бронирование.
@@ -2646,7 +2646,7 @@
 2800,9,Expert 1,Hotel,Checking out,Mi trovas ĝin iom multekosta,I find it a little expensive.,少し高いと感じます。,我觉得有点贵。,조금 비싼 것 같아요.,"Мне кажется, это немного дороговато."
 2801,10,Expert 2,Hotel,Checking out,Ĉu mi povas uzi personan ĉekon?,Can I use a personal cheque?,個人の小切手は使えますか？,我可以使用个人支票吗？,개인 수표를 사용할 수 있나요?,Я могу воспользоваться именным чеком?
 2802,9,Expert 1,Hotel,Checking out,"Mi pensas, ke estas eraro en ĉi tiu kalkulo",I think there's a mistake in this bill.,この請求書に間違いがあると思います。,我觉得这张账单有误。,이 계산서에 오류가 있는 것 같아요.,"Я думаю, в этом счёте ошибка."
-2803,8,Advanced 3,Hotel,Checking out,Mi ne havas restmonon,I haven't got any change.,小銭を持っていません。,我没有零钱。,잔돈이 없어요.,У меня нет сдачи.
+2803,8,Advanced 3,Hotel,Checking out,Mi ne havas restmonon,I haven't got any change.,お釣り用の小銭がありません。,我没有零钱找给您。,거슬러 드릴 잔돈이 없어요.,У меня нет сдачи.
 2804,10,Expert 2,Hotel,Checking out,Vi donis al mi malĝustan restmonon,You gave me the wrong change.,お釣りが間違っています。,您找错零钱了。,거스름돈을 잘못 주셨어요.,Вы неправильно дали мне сдачу.
 2805,8,Advanced 3,Hotel,Checking out,Ĉu mi povas preni miajn aĵojn el la monŝranko?,Can I have my things from the safe?,金庫から私の持ち物を受け取れますか？,我可以取回我存在保险箱里的东西吗？,금고에 맡긴 제 물건을 받을 수 있을까요?,Я могу забрать свои вещи из сейфа?
 2806,10,Expert 2,Hotel,Checking out,Ĉu iu povus helpi nin porti nian bagaĝon malsupren?,Could we have some help bringing our luggage down?,荷物を下まで運ぶのを手伝っていただけますか。,能帮我们把行李拿下来吗？,짐을 아래층으로 옮기는 것을 도와주실 수 있을까요?,Не мог бы кто-нибудь нам помочь снести багаж вниз?
@@ -2945,7 +2945,7 @@
 3099,10,Expert 2,Restaurant & Pub,During the Meal,Je kioma horo fermiĝas la kuirejo?,What time does the kitchen close?,キッチンは何時に閉まりますか？,厨房几点关门？,주방은 몇 시에 문을 닫나요?,Во сколько закрывается кухня?
 3100,3,Intermediate 1,Restaurant & Pub,Paying the Bill,"La kalkulon, mi petas","The bill, please.",お会計をお願いします。,请结账。,계산서 주세요.,"Счёт, пожалуйста."
 3101,3,Intermediate 1,Restaurant & Pub,Paying the Bill,Jen via kalkulo,Here is your bill.,こちらがお会計です。,这是您的账单。,여기 계산서입니다.,Вот ваш счёт.
-3102,3,Intermediate 1,Restaurant & Pub,Paying the Bill,Ni dividu ĝin,Let's split it.,割り勘にしましょう。,我们分开付吧。,나눠서 계산하죠.,Давай разделим его.
+3102,3,Intermediate 1,Restaurant & Pub,Paying the Bill,Ni dividu ĝin,Let's split it.,割り勘にしましょう。,我们分摊一下账单吧。,나눠서 계산하죠.,Давай разделим его.
 3103,3,Intermediate 1,Restaurant & Pub,Paying the Bill,Gardu la restmonon,Keep the change.,お釣りは取っておいてください。,不用找了。,거스름돈은 가지세요.,Сдачи не надо.
 3104,5,Intermediate 3,Restaurant & Pub,Paying the Bill,Tio estis tre bongusta,That was very tasty.,とても美味しかったです。,非常好吃。,정말 맛있었어요.,Было очень вкусно.
 3105,4,Intermediate 2,Restaurant & Pub,Paying the Bill,"Ĉu ni povus pagi, mi petas?","Could we pay, please?",今、お支払いしてもよろしいですか？,我们可以结账了吗？,지금 계산해도 될까요?,"Могли бы мы заплатить, пожалуйста?"
@@ -2975,7 +2975,7 @@
 3129,10,Expert 2,Restaurant & Pub,Paying the Bill,Bonvolu skribi tion sur mian konton,"Put it on my bill, please.",私の勘定につけてください。,请把它记在我的账上。,제 계산에 포함해 주세요.,"Запишите это на мой счёт, пожалуйста."
 3130,10,Expert 2,Restaurant & Pub,Paying the Bill,"Mi kredas, ke la kalkulo estas malĝuste sumigita",I believe the bill is added up wrong.,お会計の合計が間違っていると思います。,我认为账单加错了。,계산서 합계가 잘못 계산된 것 같아요.,"Мне кажется, счёт неправильно подытожен."
 3131,3,Intermediate 1,Restaurant & Pub,Complaints,Ĝi ne estas freŝa,It isn't fresh.,新鮮ではありません。,不新鲜。,신선하지 않아요.,Это несвежее.
-3132,3,Intermediate 1,Restaurant & Pub,Complaints,Ĝi estas tro spica,It is too spicy.,辛すぎます。,太辣了。,너무 매워요.,Это слишком острое.
+3132,3,Intermediate 1,Restaurant & Pub,Complaints,Ĝi estas tro spica,It is too spicy.,香辛料が効きすぎています。,香辛料味太重了。,향신료 맛이 너무 강해요.,Это слишком острое.
 3133,3,Intermediate 1,Restaurant & Pub,Complaints,Ĉi tio ne estas pura,This isn't clean.,これはきれいじゃありません。,这不干净。,이건 깨끗하지 않아요.,Она нечистая.
 3134,3,Intermediate 1,Restaurant & Pub,Complaints,Mi ne mendis ĉi tion,I didn't order this.,こちらは注文していません。,我没点这个。,이거 주문하지 않았어요.,Я это не заказывал.
 3135,4,Intermediate 2,Restaurant & Pub,Complaints,"Kio okazis, sinjoro?","What's wrong, sir?",どうなさいましたか？,先生，您怎么了？,무슨 일이 있으신가요?,"Что случилось, сэр?"
@@ -3156,7 +3156,7 @@
 3310,8,Advanced 3,Food,Vegetables,Ne uzu tro multe da akra kapsiko,Don't use too much chilli.,唐辛子を入れすぎないでください。,不要放太多辣椒。,고추를 너무 많이 넣지 마세요.,Не кладите слишком много чили.
 3311,6,Advanced 1,Food,Vegetables,"Mi prenos tomatsupon, mi petas","I'll have some tomato soup, please.",トマトスープをお願いします。,请给我来点番茄汤。,토마토 수프 좀 주세요.,"Я хочу томатный суп, пожалуйста."
 3312,8,Advanced 3,Food,Vegetables,Mi ŝatus la francan cepan supon,I'd like the French onion soup.,フレンチオニオンスープをお願いします。,我想要一份法式洋葱汤。,프렌치 어니언 수프로 주세요.,Я бы хотела французский луковый суп.
-3313,6,Advanced 1,Food,Vegetables,Mi ŝatus la panumitan kukurbeton,I'd like the breaded courgette.,ズッキーニのフライをお願いします。,我要一份炸西葫芦。,빵가루를 입힌 주키니를 주세요.,Я бы хотела цукини в панировке.
+3313,6,Advanced 1,Food,Vegetables,Mi ŝatus la panumitan kukurbeton,I'd like the breaded courgette.,パン粉をまぶしたズッキーニのフライをお願いします。,我要一份裹了面包糠的炸西葫芦。,빵가루를 입힌 주키니를 주세요.,Я бы хотела цукини в панировке.
 3314,8,Advanced 3,Food,Vegetables,"Mi ŝatus la betojn kun kapra fromaĝo, mi petas","I'd like the beetroots with goat cheese, please.",ビーツとゴートチーズをお願いします。,我要一份甜菜配山羊奶酪，谢谢。,비트와 염소 치즈로 주세요.,"Я бы хотел свёклу с козьим сыром, пожалуйста."
 3315,7,Advanced 2,Food,Vegetables,Ili volus kelkajn kukumojn,They would like some cucumbers.,きゅうりを少しいただきたいそうです。,他们想要一些黄瓜。,그들은 오이를 좀 원해요.,Они хотели бы огурцы.
 3316,7,Advanced 2,Food,Vegetables,"Mi pensas, ke mi prenos la kukurban supon",I think I'll have the pumpkin soup.,かぼちゃのスープをいただこうと思います。,我想要南瓜汤。,저는 호박수프로 할게요.,"Думаю, я буду тыквенный суп."
@@ -3279,7 +3279,7 @@
 3433,5,Intermediate 3,Shopping,Clothes,Bonvolu provi ĉi tiun,Please try this one.,こちらをお試しください。,请试试这个。,이걸 한번 입어 보세요.,"Пожалуйста, попробуйте эту."
 3434,5,Intermediate 3,Shopping,Clothes,Mi ŝatus provi ĝin,I'd like to try it on.,試着してみたいです。,我想试穿一下。,입어보고 싶어요.,Я бы хотела его примерить.
 3435,5,Intermediate 3,Shopping,Clothes,Ĉu vi havas provejon?,Have you got a fitting room?,試着室はありますか？,请问有试衣间吗？,피팅룸이 있나요?,У вас есть примерочная?
-3436,5,Intermediate 3,Shopping,Clothes,Ĉu ĉi tio bone aspektas sur mi?,Does this look good on me?,これ、私に似合ってる？,这个适合我吗？,이거 저한테 잘 어울리나요?,Он хорошо на мне смотрится?
+3436,5,Intermediate 3,Shopping,Clothes,Ĉu ĉi tio bone aspektas sur mi?,Does this look good on me?,これ、私に似合ってる？,我穿这个好看吗？,이거 저한테 잘 어울리나요?,Он хорошо на мне смотрится?
 3437,5,Intermediate 3,Shopping,Clothes,Ĝi aspektas bonege sur vi!,It looks great on you!,とてもお似合いですよ！,你穿起来真好看！,정말 잘 어울려요!,Оно смотрится на вас отлично!
 3438,6,Advanced 1,Shopping,Clothes,Mi ne ŝatas la koloron,I don't like the colour.,この色はあまり好きではありません。,我不喜欢这个颜色。,저는 이 색이 마음에 들지 않아요.,Мне не нравится этот цвет.
 3439,6,Advanced 1,Shopping,Clothes,Ĝi estas tro malvasta ĉi tie,It's too tight here.,ここがきつすぎます。,这里太紧了。,여기가 너무 꽉 껴요.,Здесь слишком тесно.
@@ -3753,7 +3753,7 @@
 3907,2,Beginner 2,Leisure Time,At the Museum,Kiom kostas la eniro?,How much is the entrance fee?,入場料はいくらですか。,门票多少钱？,입장료가 얼마인가요?,Сколько стоит входной билет?
 3908,2,Beginner 2,Leisure Time,At the Museum,La eniro estas senpaga,The entrance is free.,入場は無料です。,入场是免费的。,입장은 무료입니다.,Вход бесплатный.
 3909,3,Intermediate 1,Leisure Time,At the Museum,Ĉu ni povas ĉirkaŭrigardi?,Can we look round?,中を見学してもよろしいですか？,我们可以参观一下吗？,둘러봐도 될까요?,Мы можем тут осмотреться?
-3910,4,Intermediate 2,Leisure Time,At the Museum,Kies laboro estas ĉi tio?,Whose work is this?,これは誰の作品ですか？,这是谁的作品？,이것은 누구의 작품인가요?,Чья это работа?
+3910,4,Intermediate 2,Leisure Time,At the Museum,Kies verko estas ĉi tio?,Whose work is this?,これは誰の作品ですか？,这是谁的作品？,이것은 누구의 작품인가요?,Чья это работа?
 3911,4,Intermediate 2,Leisure Time,At the Museum,Ĉu ĉi tio estas originalo?,Is this an original?,これは真作ですか？,这是真迹吗？,이것이 원본인가요?,Это подлинник?
 3912,2,Beginner 2,Leisure Time,At the Museum,Ĉu vi ŝatas modernan arton?,Do you like modern art?,現代アートはお好きですか？,你喜欢现代艺术吗？,현대미술을 좋아하세요?,Тебе нравится современное искусство?
 3913,4,Intermediate 2,Leisure Time,At the Museum,Ĉu ĉi tie estas historia muzeo?,Is there a museum of history?,歴史博物館はありますか。,这里有历史博物馆吗？,역사 박물관이 있나요?,Тут есть исторический музей?
@@ -4087,7 +4087,7 @@
 4241,7,Advanced 2,Leisure Time,Having Guests,Ĉu iu volus teon aŭ kafon?,Would anyone like tea or coffee?,お茶かコーヒー、いかがですか？,有人想喝茶或咖啡吗？,차나 커피 드실 분 계신가요?,Кто-нибудь хотел бы чай или кофе?
 4242,7,Advanced 2,Leisure Time,Having Guests,"Mi preferus, ke vi ne fumu ĉi tie",I'd prefer it if you didn't smoke in here.,ここではタバコを吸わないでいただけると助かります。,我希望你不要在这里抽烟。,여기서 담배를 피우지 않으셨으면 좋겠어요.,"Я бы предпочла, чтобы вы не курили здесь."
 4243,9,Expert 1,Leisure Time,Having Guests,Kion vi ŝatus por vespermanĝo?,What would you like for dinner?,夕食に何が食べたいですか？,你晚餐想吃什么？,저녁으로 무엇을 드시고 싶으세요?,Что бы вы хотели на ужин?
-4244,9,Expert 1,Leisure Time,Having Guests,Kiom ofte vi mendas picon hejmen?,How often do you order pizza to your home?,自宅にピザを注文するのはどのくらいの頻度ですか？,你多久会在家点一次披萨？,집에 피자를 얼마나 자주 시켜 드시나요?,Как часто вы заказываете домой пиццу?
+4244,9,Expert 1,Leisure Time,Having Guests,Kiom ofte vi mendas picon hejmen?,How often do you order pizza to your home?,自宅にピザを注文するのはどのくらいの頻度ですか？,你多久会点一次披萨外卖送到家？,집에 피자를 얼마나 자주 시켜 드시나요?,Как часто вы заказываете домой пиццу?
 4245,9,Expert 1,Leisure Time,Having Guests,"Atentu, la telero estas tre varma!","Careful, the plate's very hot!",気をつけて、お皿がとても熱いですよ！,小心，盘子很烫！,"조심하세요, 접시가 아주 뜨거워요!","Осторожно, тарелка очень горячая!"
 4246,7,Advanced 2,Leisure Time,Having Guests,"Ĉu vi povus transdoni la buteron, mi petas?","Could you pass the butter, please?",バターを取っていただけますか？,请把黄油递给我好吗？,버터 좀 건네주시겠어요?,"Не могли бы вы передать сливочное масло, пожалуйста?"
 4247,9,Expert 1,Leisure Time,Having Guests,En la fridujo estas kelkaj pomoj,There are some apples in the fridge.,冷蔵庫にりんごがいくつか入っています。,冰箱里有一些苹果。,냉장고에 사과가 몇 개 있어요.,В холодильнике есть яблоки.
@@ -4320,7 +4320,7 @@
 4474,5,Intermediate 3,Services,Repairs,Ni povas ripari ĝin dum vi atendas,We can fix it while you wait.,お待ちいただいている間に修理できます。,您可以现场等候，我们会为您修好。,기다리시는 동안 바로 수리해 드릴 수 있습니다.,Мы можем починить её пока вы ждёте.
 4475,6,Advanced 1,Services,Repairs,Ĉu mi povus havi ŝlosilringon?,Could I have a key ring?,キーホルダーをいただけますか？,请给我一个钥匙扣。,열쇠고리 하나 주실 수 있나요?,Можно мне кольцо для ключей?
 4476,6,Advanced 1,Services,Repairs,Ĉu vi povus fari kopion de ĉi tiu ŝlosilo?,Could I have this key cut?,この鍵を複製してもらえますか？,请问可以照这把钥匙配一把吗？,이 열쇠를 복사해 주실 수 있나요?,Вы можете сделать мне этот ключ?
-4477,6,Advanced 1,Services,Repairs,"Mi ŝatus po unu kopio de ĉiu el ĉi tiuj, mi petas","I'd like one copy of each of these, please.",こちらをそれぞれ1本ずつお願いします。,这些每把请给我配一把。,이것들 각각 하나씩 복사해 주세요.,"Я бы хотела по одной копии каждого из них, пожалуйста."
+4477,6,Advanced 1,Services,Repairs,"Mi ŝatus po unu kopio de ĉiu el ĉi tiuj, mi petas","I'd like one copy of each of these, please.",こちらをそれぞれ1本ずつ複製してください。,这些每把请给我配一把。,이것들 각각 하나씩 복사해 주세요.,"Я бы хотела по одной копии каждого из них, пожалуйста."
 4478,7,Advanced 2,Services,Repairs,Ĉu indas ĝin ripari?,Is it worth repairing?,修理する価値はありますか？,值得修理吗？,수리할 가치가 있을까요?,Его стоит чинить?
 4479,7,Advanced 2,Services,Repairs,Ne indas ĝin ripari,It's not worth repairing.,修理する価値はありません。,不值得修理。,수리할 가치가 없어요.,Его не стоит ремонтировать.
 4480,8,Advanced 3,Services,Repairs,Mi venis por preni mian komputilon,I've come to collect my computer.,パソコンを受け取りに来ました。,我是来取我的电脑的。,컴퓨터를 찾으러 왔어요.,Я пришла забрать компьютер.
@@ -4864,8 +4864,8 @@
 5018,5,Intermediate 3,Time & Weather,Telling the Time,Je kioma horo?,At what time?,何時にですか？,几点钟？,몇 시에요?,Во сколько?
 5019,5,Intermediate 3,Time & Weather,Telling the Time,Je la dekunua horo,At eleven o'clock.,11時に。,在十一点。,열한 시에요.,В одиннадцать часов.
 5020,5,Intermediate 3,Time & Weather,Telling the Time,Je la tria horo posttagmeze,At 3 o'clock in the afternoon.,午後3時に,下午三点,오후 3시에.,В 3 часа дня.
-5021,6,Advanced 1,Time & Weather,Telling the Time,De kioma horo?,From what time?,何時からですか？,从什么时候开始？,몇 시부터인가요?,С которого часа?
-5022,6,Advanced 1,Time & Weather,Telling the Time,Ĝis kioma horo?,Till what time?,何時までですか？,到什么时候？,몇 시까지인가요?,До которого часа?
+5021,6,Advanced 1,Time & Weather,Telling the Time,De kioma horo?,From what time?,何時からですか？,从几点开始？,몇 시부터인가요?,С которого часа?
+5022,6,Advanced 1,Time & Weather,Telling the Time,Ĝis kioma horo?,Till what time?,何時までですか？,到几点为止？,몇 시까지인가요?,До которого часа?
 5023,6,Advanced 1,Time & Weather,Telling the Time,Ĝis la unua horo,By one o'clock.,1時までに。,在一点之前。,1시까지요.,К часу.
 5024,7,Advanced 2,Time & Weather,Telling the Time,"Ĉu vi povus diri al mi, kioma horo estas, mi petas?","Could you tell me the time, please?",今、何時か教えていただけますか？,请问现在几点？,시간 좀 알려주시겠어요?,"Не могли бы вы сказать мне, который час, пожалуйста?"
 5025,7,Advanced 2,Time & Weather,Telling the Time,Estas preskaŭ la tria,It's almost three o'clock.,もうすぐ3時です。,快到三点了。,곧 세 시가 다 되어가요.,Почти три часа.
@@ -4873,7 +4873,7 @@
 5027,6,Advanced 1,Time & Weather,Telling the Time,Estas kvarono antaŭ la deka,It's a quarter to ten.,10時15分前です。,现在是九点四十五分。,열 시 15분 전이에요.,Сейчас без четверти десять.
 5028,7,Advanced 2,Time & Weather,Telling the Time,Estas kvarono post la unua,It is a quarter past one.,1時15分です。,现在是一点一刻。,지금은 1시 15분이에요.,Четверть второго.
 5029,7,Advanced 2,Time & Weather,Telling the Time,Estas ĉirkaŭ la naŭa matene,It's about nine o'clock in the morning.,午前9時ごろです。,现在大约是早上九点。,지금 아침 아홉 시쯤이에요.,Примерно девять часов утра.
-5030,8,Advanced 3,Time & Weather,Telling the Time,Je kioma horo vi vekiĝis?,What time did you wake up?,何時に起きましたか？,你几点起床的？,몇 시에 일어났어요?,Во сколько вы проснулись?
+5030,8,Advanced 3,Time & Weather,Telling the Time,Je kioma horo vi vekiĝis?,What time did you wake up?,何時に目が覚めましたか？,你几点醒的？,몇 시에 잠에서 깼어요?,Во сколько вы проснулись?
 5031,8,Advanced 3,Time & Weather,Telling the Time,Je la sesa kaj dudek kvin,At six twenty five.,6時25分に。,在六点二十五分。,여섯 시 이십오 분에요.,В шесть двадцать пять.
 5032,8,Advanced 3,Time & Weather,Telling the Time,Je kioma horo vi enlitiĝas?,What time do you go to bed?,何時に寝ますか？,你几点睡觉？,몇 시에 잠자리에 드세요?,Во сколько вы ложитесь спать?
 5033,8,Advanced 3,Time & Weather,Telling the Time,Dudek kvin minutoj post la unua,Twenty-five past one.,1時25分。,一点二十五分。,한 시 이십오 분.,Двадцать пять минут второго.
