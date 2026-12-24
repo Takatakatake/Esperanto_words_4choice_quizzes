@@ -12,6 +12,7 @@ const AMBIGUOUS_SENTENCE_GROUPS = [
   { ids: [1199, 1209], languages: ["ja", "ko"] }, // Ĉu mi povas / Ĉu ĝenas vin
   { ids: [1241, 1268] },       // Ne tuŝu min! / Forigu viajn manojn de mi!
   { ids: [1271, 1280] },       // Compliments on appearance
+  { ids: [1578, 1587] },       // Working independently / self-employment
   { ids: [2645, 2680] },       // Twin room / room with two beds
   { ids: [2823, 2835] },       // Another room / change rooms
   { ids: [2945, 2974] },       // Offering a drink
